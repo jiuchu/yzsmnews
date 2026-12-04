@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-04T04:25:35.022Z",
+  "updatedAt": "2026-12-04T06:17:11.375Z",
   "items": [
+    {
+      "id": "0657bb1c4d5cda",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "publishedAt": "2026-12-04T05:05:00.000Z",
+      "title": "APOD：2026年12月4日 – 来自BepiColombo的水星北部",
+      "titleOriginal": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "summary": "",
+      "summaryOriginal": "",
+      "contentOriginal": "APOD: 2026 December 4 –…\n\nAPOD\n\nAstronomy Picture of the Day\n\nDiscover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nExplanation: Mercury’s shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo’s Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System’s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury’s terminator, the shadow boundary between planetary night and day. Located very near Mercury’s north pole itself, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA’s Mercury Planetary Orbiter and JAXA’s Mercury Magnetospheric Orbiter.Tomorrow’s picture: MESSENGER’s First Day",
+      "category": "行星科学",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
+      "content": "APOD：2026年12月4日 –…\n\nAPOD\n\n每日天文A图\n\n探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。\n\n说明：这张航天器自拍照片捕捉到了水星阴暗的北极区域。这张照片是贝皮·科伦博号的监测摄像头1于2025年1月8日在其……期间拍摄的。第六次飞越太阳系最内侧的行星。在航天器太阳能电池阵列的左侧，可以看到沿水星晨昏线的巨大撞击坑，晨昏线是行星昼夜之间的阴影边界。这些环形山位于水星北极附近，其边缘壁会在环形山底部投下永久的阴影。这就在距离太阳最近的行星上形成了太阳系中最寒冷的一些地方！在11月21日，经过8年的内太阳系之旅，BepiColombo（贝皮·科伦坡）探测器成功进入水星轨道。这使其成为继2011年“信使号”任务成功进入水星轨道之后，第二艘做到这一点的地球飞船。今年12月，BepiColombo将释放两颗独立的“水星轨道器”来探索这个仍充满谜团的世界，它们分别是欧空局的“水星行星轨道器”和日本宇宙航空研究开发机构的“水星磁层轨道器”。磁层轨道飞行器。明天的图片：信使号的第一天",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-04T06:17:11.375Z"
+    },
     {
       "id": "2f4a81ffd73970",
       "source": "NASA",
@@ -508,6 +525,6 @@
   ],
   "translationUsage": {
     "date": "2026-12-04",
-    "characters": 2528
+    "characters": 3889
   }
 }
