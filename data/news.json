@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:17:22.279Z",
+  "updatedAt": "2026-12-04T18:17:15.419Z",
   "items": [
     {
       "id": "75de60132f144d",
@@ -69,7 +69,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-04T12:17:14.567Z"
+      "lastTranslationAttemptAt": "2026-12-04T18:17:15.419Z"
     },
     {
       "id": "aa19a9bfe8c2cd",
@@ -560,7 +560,7 @@
     }
   ],
   "translationUsage": {
-    "date": "2026-12-04",
-    "characters": 16107
+    "date": "2026-12-05",
+    "characters": 0
   }
 }
