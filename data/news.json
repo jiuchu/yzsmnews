@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-08T00:17:16.644Z",
+  "updatedAt": "2026-12-08T03:17:35.768Z",
   "items": [
+    {
+      "id": "f36e29ddc93f25",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/gallery/moon-base-envisioned-futures/",
+      "publishedAt": "2026-12-08T02:04:33.000Z",
+      "title": "月球基地展望未来",
+      "titleOriginal": "Moon Base Envisioned Futures",
+      "summary": "美国宇航局兰利研究中心的高级概念实验室制作了这些图像，以可视化美国宇航局月球基地的未来。这些图像并非旨在规定实施方式、方法或范围。相反，它们的目的是通过人类在月球南极地区长期驻留可能开展的活动类型来激发公众的想象力。",
+      "summaryOriginal": "The Advanced Concepts Lab at NASA’s Langley Research Center developed these images to visualize the future of NASA’s Moon Base. These images are not meant to prescribe implementation, approach, or scope. Rather, they are meant to inspire the public with the types of activities that an enduring human presence in the lunar South Pole region might enable.",
+      "contentOriginal": "The Advanced Concepts Lab at NASA’s Langley Research Center developed these concept renderings to visualize the future of the Moon Base. These images are not meant to prescribe implementation, approach, or scope. Rather, they are meant to illustrate the types of activities that an enduring human presence in the lunar South Pole region might enable.",
+      "category": "行星科学",
+      "image": "",
+      "content": "美国宇航局兰利研究中心的高级概念实验室制作了这些概念效果图，以可视化月球基地的未来。这些图像并非旨在规定实施方式、方法或范围。相反，它们旨在说明人类长期驻留月球南极地区可能开展的活动类型。",
+      "contentTranslationPending": false,
+      "contentFetchedAt": "2026-12-08T03:17:36.415Z",
+      "contentFetchAttemptAt": "2026-12-08T03:17:36.415Z",
+      "translationPending": false,
+      "lastTranslationAttemptAt": "2026-12-08T03:17:35.768Z"
+    },
     {
       "id": "3ccd39102b17e7",
       "source": "NASA",
@@ -630,6 +649,6 @@
   ],
   "translationUsage": {
     "date": "2026-12-08",
-    "characters": 0
+    "characters": 732
   }
 }
