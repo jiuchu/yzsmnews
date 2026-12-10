@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-10T18:17:20.409Z",
+  "updatedAt": "2026-12-10T21:17:20.566Z",
   "items": [
+    {
+      "id": "30748f08d72380",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+      "publishedAt": "2026-12-10T21:11:31.000Z",
+      "title": "美国宇航局科学家发现月球岩石图案揭示了隐藏的历史",
+      "titleOriginal": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
+      "summary": "NASA 科学家研究了岩石在月球近侧熔岩平原上的分布情况，以弄清这种分布模式能够揭示该区域的地质历史。根据美国宇航局LRO（月球勘测轨道器）的表面温度测量结果，估算地表岩石的覆盖程度，并参考通过计数陨石坑来估算地表年龄的现有地图，",
+      "summaryOriginal": "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA’s LRO (Lunar Reconnaissance Orbiter), and referencing existing maps that estimate surface ages by counting craters",
+      "contentOriginal": "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA’s LRO (Lunar Reconnaissance Orbiter), and referencing existing maps that estimate surface ages by counting craters in LRO images, a new study found that rock abundance gradually decreases as surface age increases. This is because the longer rocks sit on the Moon, the more time there is for them to be shattered into dust, called regolith, by asteroids, meteoroids, and other objects colliding with the Moon. Another option is that a thicker blanket of regolith in these areas may cushion impacts causing fewer rocks to spew from deep below the subsurface. Notably, scientists reported in Geophysical Research Letters on Dec. 7, that rock abundances decline significantly on surfaces that are about 3.5 billion years old or older. This could be a clue that a period of solar system history marked by heavy asteroid bombardment may have tapered off around this time, allowing more rocks to accumulate once the stream of collisions subsided. The study also found that rocky areas tend to be clustered around small impact craters, groups of secondary craters (made by debris thrown from a large impact), and tectonic faults. For future Artemis crews, the Moon’s rocks could be more than obstacles underfoot. Samples from clusters of rocks could help scientists piece together how impacts reshaped the lunar surface and what that record reveals about the Moon’s early history.",
+      "category": "行星科学",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/M170605553LR_thumb.png?w=1000&h=1000&fit=clip",
+      "content": "NASA 科学家研究了岩石在月球近侧熔岩平原上的分布情况，以弄清这种分布模式能揭示该区域的地质历史的哪些信息。一项新研究利用NASA的LRO（月球勘测轨道器）的表面温度测量数据对地表岩石程度进行了估算，并参考了通过统计LRO图像中的撞击坑来估算地表年龄的现有地图，该研究发现随着地表年龄的增加，岩石丰度逐渐降低。这是因为岩石在月球上停留的时间越长，它们被小行星、流星体和其他撞击月球的天体撞碎成尘埃（称为“月壤”）的时间就越长。另一种可能性是，这些区域较厚的风化层可能缓冲了撞击，导致从地下深处喷出的岩石较少。值得注意的是，科学家们在12月7日的《地球物理研究快报》上报告称，在地质年龄约35亿年或更久的表面上，岩石丰度显著下降。这可能是一个线索，表明以大量小行星撞击为标志的太阳系历史时期可能在此时左右逐渐平息，撞击潮减弱后，更多的岩石得以积累。该研究还发现，岩石区域往往聚集在小撞击坑、次生撞击坑群（由大型撞击抛出的碎片形成）和构造断层周围。对于未来的“阿耳特弥斯”宇航员来说，月球岩石可能不仅仅是脚下的障碍物。来自岩石群的样本可以帮助科学家拼凑出撞击是如何重塑月球表面的，以及这些记录揭示了月球早期历史的哪些信息。",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
+    },
+    {
+      "id": "00a6ad7a570911",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
+      "publishedAt": "2026-12-10T19:02:24.000Z",
+      "title": "空间站上的“心脏、呼吸和运动”研究包机组研究日程安排",
+      "titleOriginal": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
+      "summary": "周四，国际空间站上的日程安排满满当当，主要开展了生物医学研究，以确保第75次长期考察任务的宇航员在失重环境下生活时保持健康。科学和生命支持硬件的维护工作为轨道居民的一天画上了句号，使他们能够继续在近地轨道上开展先进的作业。",
+      "summaryOriginal": "Biomedical research ensuring the Expedition 75 crew stays healthy while living in weightlessness filled the schedule aboard the International Space Station on Thursday. Scientific and life support hardware maintenance rounded out the day for the orbital residents to keep up advanced operations in low Earth orbit.",
+      "contentOriginal": "Biomedical research ensuring the Expedition 75 crew stays healthy while living in weightlessness filled the schedule aboard the International Space Station on Thursday. Scientific and life support hardware maintenance rounded out the day for the orbital residents to keep up advanced operations in low Earth orbit.\n\nVein scans, exercise research, and breath recordings are just some of the many types of investigations underway aboard the orbital outpost. The variety of life science gives doctors a broad long-term view of how astronauts’ bodies adapt to microgravity. New insights guide treatments and therapies for space-caused conditions and ground-based ailments to improve health on and off the Earth.\n\nNASA flight engineers Luke Delaney and Anil Menon joined each other in the Columbus laboratory module for blood tests and vein scans to assess the circulatory system’s adaptation to space. Delaney led the Venous Flow study assisting Menon while processing his blood sample, measuring his blood pressure, and scanning his neck veins with the Ultrasound 3 device. Doctors on the ground monitored the imaging activities in real time.\n\nNASA flight engineer Jessica Watkins focused on housekeeping duties unpacking medical supplies recently shipped aboard Northrop Grumman’s Cygnus XL cargo spacecraft. Afterward, Watkins charged lithium-ion batteries in the Quest airlock that power spacesuits then wrapped up her shift cleaning fans inside the Unity module.\n\nThe new European Enhanced Exploration Exercise Device (E4D), a compact workout device being tested for usage on future spacecraft, continues to be evaluated aboard the orbital outpost. Flight engineer Joshua Kutryk of CSA (Canadian Space Agency) performed a series of resistive cable workouts and rowing exercises on the E4D that may keep crews fit on future human deep space exploration missions. Kutryk also continued setting up a high-resolution camera inside the Kibo laboratory module that can be remotely controlled by commercial users on the ground.\n\nThe human respiratory system was the subject for an ongoing Roscosmos investigation with station commander Pyotr Dubrov and flight engineers Anna Kikina and Sergey Tetryatnikov on Thursday. The cosmonauts took turns wearing an acoustic sensor around their necks that recorded their rapid exhalation rate. The high-quality airway sound recordings will be sent down to Earth for analysis.\n\nDubrov and Kikina also worked together and set up a new experimental suit that pulls blood back toward a crew member’s lower body to protect cardiovascular health in microgravity. Teteryatnikov jogged on the Zvezda service module’s treadmill while attached to electrodes measuring his heart activity for a standard fitness test.\n\nLearn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts.",
+      "category": "生命支持",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/sm-iss075e0301066.jpg?w=1365",
+      "content": "",
+      "translationPending": false,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
+    },
     {
       "id": "6009f4d4aef6f9",
       "source": "NASA",
@@ -40,9 +74,9 @@
       "source": "ESA",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "publishedAt": "2026-12-10T12:00:00.000Z",
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "title": "抵达：BepiColombo成为首个飞往水星的双航天器任务",
       "titleOriginal": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
+      "summary": "一个任务，两艘独立航天器。经过八年在太阳系内层的飞行，以及长达数月的抵达轨道机动，欧空局/JAXA的BepiColombo任务现已在水星部署了两颗轨道器。2026年12月9日晚，欧洲航天局的水星行星轨道飞行器（MPO）和日本宇宙航空研究开发机构的“Mio”轨道飞行器彼此分离。",
       "summaryOriginal": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
       "category": "行星科学",
       "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__frame_card/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.c9ef9f98.webp",
@@ -51,8 +85,8 @@
       "contentTranslationPending": true,
       "contentFetchedAt": "2026-12-10T12:17:21.821Z",
       "contentFetchAttemptAt": "2026-12-10T12:17:21.821Z",
-      "translationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T12:17:21.768Z"
+      "translationPending": false,
+      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
     },
     {
       "id": "92b5534ef01ce3",
@@ -66,10 +100,10 @@
       "contentOriginal": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.\n\nThe Moon Base Transportation Engineering Support (TENS) award is a fixed-price, level-of-effort task order under the company’s existing One Acquisition Solution for Integrated Services Plus contract with the U.S. General Services Administration. The task order has a total potential value of approximately $45.8 million. The base period runs from Monday, Jan. 4, through Sept. 30, 2027. If NASA exercises all four one-year options and the final two-month option, work will continue through Nov. 29, 2031.\n\nUnder TENS, engineers at NASA Kennedy will independently analyze how commercial spacecraft and their cargo will perform during launch and flight. They will review spacecraft designs and test results to help NASA assess whether a provider can meet the requirements for each delivery.\n\nFor information about NASA and agency programs, visit:\n\nhttps://www.nasa.gov\n\n-end-\n\nJames GannonHeadquarters, Washington(202) 358‑1600james.h.gannon@nasa.gov\n\nKenna PellJohnson Space Center, Houston281-483-5111kenna.m.pell@nasa.gov\n\nShare\n\nDetails\n\nRelated Terms",
       "category": "行星科学",
       "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-      "content": "",
+      "content": "美国宇航局已选定a.i. solutions Inc.为该机构位于佛罗里达州的肯尼迪航天中心月球基地运输办公室提供工程和任务运营支持。该办公室与商业供应商合作，提供建造和维持月球基地所需的设备和物资。\n\n月球基地运输工程支持（TENS）合同是一项固定价格、按工作量计费的任务订单，属于该公司与美国总务管理局签订的现有“综合服务增强版单一采购解决方案”合同。该任务订单的总潜在价值约为4580万美元。基本期限为1月4日（星期一）至9月 2027年9月30日。如果NASA行使所有四个为期一年的续约选项和最后一个为期两个月的续约选项，工作将持续到2031年11月29日。\n\n根据TENS，肯尼迪航天中心将独立分析商业航天器及其载荷在发射和飞行过程中的表现。他们将审查航天器的设计和测试结果，以帮助NASA评估供应商是否能够满足每次运送的要求。\n\n有关NASA及其机构计划的信息，请访问：\n\nhttps://www.nasa.gov\n\n-全文完-\n\nJames Gannon总部，华盛顿(202) 358‑1600james.h.gannon@nasa.gov肯纳·佩尔约翰逊航天中心， Houston281-483-5111kenna.m.pell@nasa.gov\n\n分享\n\n详情\n\n相关术语",
       "translationPending": false,
-      "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T15:17:22.543Z"
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
     },
     {
       "id": "052623f9af2b1b",
@@ -93,17 +127,17 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/goddard/etd/events/ccmpp/",
       "publishedAt": "2026-12-09T20:32:19.000Z",
-      "title": "Contamination, Coatings, Materials, and Planetary Protection Workshop",
+      "title": "污染、涂层、材料和行星保护研讨会",
       "titleOriginal": "Contamination, Coatings, Materials, and Planetary Protection Workshop",
-      "summary": "The 2028 NASA Contamination, Coatings, Materials, and Planetary Protection (CCMPP) Workshop will be hosted in-person and virtually in spring 2028. This multidisciplinary workshop focused on fostering successful space missions is free of charge and open for attendance to NASA Centers, Industry, Academia, International Organizations, and others interested in the subject matter.",
+      "summary": "2028年NASA污染、涂层、材料和行星保护（CCMPP）研讨会将于2028年春季以线下和线上方式举行。本次多学科研讨会旨在促进太空任务的成功实施，免费向NASA各中心、业界、学术界、国际组织以及对该主题感兴趣的其他人士开放。",
       "summaryOriginal": "The 2028 NASA Contamination, Coatings, Materials, and Planetary Protection (CCMPP) Workshop will be hosted in-person and virtually in spring 2028. This multidisciplinary workshop focused on fostering successful space missions is free of charge and open for attendance to NASA Centers, Industry, Academia, International Organizations, and others interested in the subject matter.",
       "contentOriginal": "Contamination, Coatings,…\n\nCapabilitiesFacilitiescore Flight SystemsFlight Dynamics FacilityIn-space Servicing, Assembly, and Manufacturing (ISAM)\n\nThe Contamination, Coatings, Materials and Planetary Protection Workshop is focused on fostering successful space missions.\n\nThe 2028 NASA Contamination, Coatings, Materials, and Planetary Protection (CCMPP) Workshop will be hosted in-person and virtually in spring 2028.\n\nThis multidisciplinary workshop focused on fostering successful space missions is free of charge and open for attendance to NASA Centers, Industry, Academia, International Organizations, and others interested in the subject matter.\n\nThe CCMPP Workshop will include three days of cutting edge and thought-provoking presentations. This biannual workshop is invaluable in bringing together contamination, coatings, materials, and planetary protection engineers from all over the world to share knowledge collaborate on ideas, and examine new technologies for the betterment of space missions.\n\nContact us with any questions regarding the upcoming workshop in spring 2028.\n\nAbstract Topics\n\nAnalysis Methods\n\nMonitoring and Verification\n\nContamination Sources\n\nContamination Control Implementation Methods\n\nInstrumentation and Technology Applications\n\nContamination Analysis\n\nCleaning, Monitoring, and Verification Methods\n\nContamination Modeling\n\nEnvironmental Contamination Effects\n\nIn-Flight Contamination Mitigation\n\nContamination Characterization Methods\n\nPlume Analysis and Effects\n\nClean Room Implementation, Monitoring, and Maintenance\n\nLaunch Site Operations\n\nLessons Learned in Contamination\n\nMini-Tutorials or Demonstrations (suitable for WebEx presentation)\n\nThermal Control Surfaces\n\nAdvanced Aerospace Coatings\n\nThin Film Technologies\n\nMaterials\n\nAdditive Manufacturing\n\nMaterials Testing and Evaluation\n\nFailure Analysis and Characterization\n\nPlanetary Protection\n\nPP Sampling and Verification\n\nHardware Management and Sterile Processing\n\nBioburden Reducing Processes\n\nCoatings Technologies\n\nVacuum Deposition Coatings\n\nSpray Application Coatings\n\nOptical Coatings\n\nSpecial Purpose Paints\n\nCoatings Flight Experiments\n\nResearch and Development Efforts\n\nTesting and Qualification Efforts\n\nAdvancement of Application and Processing Techniques\n\nEmerging Innovative Materials and Nanotechnology in Coatings\n\nThermal/Optical Property Characterization Efforts\n\nCoatings on Past, Current, and Future NASA Missions\n\nLessons Learned in Coatings\n\nFailure Analysis of Aerospace Components\n\nNon-Destructive Evaluation Techniques\n\nLightweight Alloys\n\nStructural Alloys\n\nBearing and Lubrication Technologies\n\nRadiation Effects on Materials\n\nComposite Materials and Structures\n\nSurface Analysis\n\nPolymer Processing\n\nElectronic Packaging Materials\n\nHigh Temperature Materials\n\nVacuum Stability\n\nMetal Processing\n\nBrazing and Welding\n\nMechanical Testing\n\nLessons Learned in Materials\n\nSampling Techniques\n\nSampling Processing\n\nAseptic Processing\n\nBuilding Sterilizable Hardware\n\nCharacterizing Extremophiles\n\nPlanetary Protection Risk Analysis\n\nPlanetary Protection Modeling\n\nSample Return\n\nEffects of Radiation Exposure\n\nPlanetary Protection for Manned Missions\n\nBiobarriers and Preventing Recontamination\n\nBiofilm Prevention\n\nLessons Learned in Planetary Protection\n\nWorkshops",
       "category": "行星科学",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/08/54661327971-54336d1472-o.jpg?w=1536",
       "content": "",
-      "translationPending": true,
+      "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T15:17:22.543Z"
+      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
     },
     {
       "id": "7b571f3a8b3be3",
@@ -603,7 +637,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T15:17:22.543Z"
+      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
     },
     {
       "id": "aa19a9bfe8c2cd",
@@ -791,44 +825,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-11-27T12:17:14.554Z"
-    },
-    {
-      "id": "284a39e2dc64a7",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "publishedAt": "2026-11-27T05:05:00.000Z",
-      "title": "APOD：2026年11月27日 – 月亮观察者",
-      "titleOriginal": "APOD: 2026 November 27 – The Moon Watchers",
-      "summary": "",
-      "summaryOriginal": "",
-      "contentOriginal": "APOD: 2026 November 27 –…\n\nAPOD\n\nAstronomy Picture of the Day\n\nDiscover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nExplanation: On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase. Known to some as a Beaver Moon, November’s Full Moon was also near perigee, the closest point in its elliptical orbit around planet Earth. That made it one of the biggest and brightest Full Moons, also known as a supermoon. In fact, November’s Full Moon was the first in a series of four consecutive Full Moon’s near perigee. So your next chance to watch a supermoon rise will be when the Cold Moon rises on December 23.Tomorrow’s picture: remember where you parked",
-      "category": "行星科学",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg?w=2022&h=2048&fit=clip",
-      "content": "APOD：2026年11月27日 –…\n\nAPOD\n\n每日天文一图\n\n探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。\n\n说明：11月24日，我们美丽星球上的所有居民都可以看到月亮在夕阳的对面升起。在田野、栅栏、后院上方的暮色天空中很容易看到，甚至石墙，月亮又大又亮，正处于满月阶段。11月的满月也被一些人称为海狸月，它也接近近地点，即其绕地球椭圆轨道上离地球最近的点。这使它成为最大、最亮的满月之一，也被称为超级月亮。事实上，11月的满月是连续四次近地点的满月中的第一次。因此，您的下一次下一次有机会观赏超级月亮升起将是12月23日的冷月升起。明天的图片：记住您停车的位置。",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-11-27T06:17:14.213Z"
-    },
-    {
-      "id": "8cd7bb44a04c62",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-      "publishedAt": "2026-11-25T17:53:42.000Z",
-      "title": "美国宇航局关注未来菜单的作物候选",
-      "titleOriginal": "NASA Eyes Crop Candidates for Future Menus",
-      "summary": "随着美国宇航局为未来的月球和火星任务做准备，研究人员正在研究一些作物，这些作物可以在远离地球的地方为宇航员提供新鲜食物、营养和多样性。这样的作物品种有助于丰富深空菜单，而本周美国庆祝感恩节之际，人们对此尤为关注。",
-      "summaryOriginal": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.",
-      "category": "生命支持",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&h=618&fit=clip",
-      "translationPending": false,
-      "lastTranslationAttemptAt": "2026-11-26T07:20:30.755Z",
-      "contentOriginal": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.\n\nRecent testing points to strawberries, cucumbers, and lemon basil as potential options for future explorers. Space crops can absorb carbon dioxide, produce oxygen, and recycle water. These capabilities will become increasingly important as crewed missions extend farther from our home planet.\n\nWhile space crop research advances on Earth, capabilities are also expanding in space. A new investigation from NASA’s Biological and Physical Sciences Division is set to launch to the International Space Station, where the first-of-its-kind prototype growth chamber will provide critical insights for developing crop production systems that could grow crops like these for future Moon Base habitats and Mars missions.\n\nSweet space strawberries\n\nStrawberries are among the few sweet fruits under consideration for spaceflight and are nutritious, aromatic, and self-pollinating.\n\nResearchers at NASA’s Kennedy Space Center in Florida are growing strawberries in flight-like growth chambers to evaluate the potential space crop, and NASA partners at The Australian Research Council Centre for Excellence in Plants for Space also are helping expand knowledge of space strawberries.\n\nResearchers at NASA Kennedy, the University of Melbourne, and the University of Western Australia recently tested a wild strawberry against NASA’s leading strawberry candidate, ‘Delizz,’ to see which thrived better under simulated space conditions.\n\nDelizz and the wild strawberry produced very different fruits, according to a study published in September in the journal Life Sciences in Space Research. Delizz grew large, red fruit, while the wild strawberry produced small, yellow fruit due to a recessive genetic mutation.\n\nBut looks are not everything. When grown from a seed, the wild strawberry produced twice as many buds, flowers, and fruit as Delizz. Ultimately, however, NASA’s pick kept its top spot, as the wild strawberry grew too many runners that would take up valuable room aboard a spacecraft.\n\nCucumbers show promise\n\nMany crops have been grown in space, but none so far have come from the gourd family. Cucumbers could be the first.\n\nBefore crops like cucumbers can be grown and eaten in space, they must undergo extensive testing. NASA-funded researchers recently evaluated cucumbers for their growth, yield, and nutrition under spaceflight conditions.\n\nThe researchers found that while the plants showed some signs of enlarged leaves, they produced a steady stream of edible fruit, according to a study published in August in the journal HortScience.\n\nOffering a variety of crops, such as cucumbers, not only benefits astronauts’ diets and mental well-being, but it also increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions.\n\nSpicing up spaceflight\n\nHerbs can spice up life in space, turning a bland meal into a bold one.\n\nLemon basil, an edible herb with a citrus scent and taste, is making strides in testing at NASA Kennedy.\n\nResearchers report that lemon basil passed its preliminary round of space crop testing and successfully underwent seed sanitization, which is required before spaceflight to remove microorganisms from the seeds. Lemon basil’s next steps include assessing its growth in plant pillows, which can house plants aboard the space station.\n\nMenu fatigue can quickly become a problem for astronauts, but fresh herbs like lemon basil help transform packaged meals into something new and satisfying, supporting human health and performance in space.\n\nBiological & Physical Sciences Division\n\nNASA’s Biological and Physical Sciences Division pioneers scientific discovery and enables exploration by using space environments to conduct investigations not possible on Earth. Studying biological and physical phenomena under extreme conditions allows researchers to advance the fundamental scientific knowledge required to go farther and stay longer in space, while also benefitting life on Earth.",
-      "contentTranslationPending": false,
-      "content": "在NASA为未来的月球和火星任务做准备之际，研究人员正在研究一些作物，这些作物可以在远离地球的地方为宇航员提供新鲜食物、营养和多样性。这样的作物品种有助于丰富深空菜单，而本周正值美国庆祝感恩节，这个问题也备受关注。\n\n最近的测试表明，草莓、黄瓜和柠檬罗勒是未来宇航员的潜在选择。太空作物可以吸收二氧化碳、产生氧气并循环利用水。随着载人任务飞得离我们的母星越来越远，这些能力将变得越来越重要。\n\n随着太空作物研究在地球上取得进展，太空方面的能力也在不断拓展。美国宇航局生物与物理科学部的一项新研究即将送往国际空间站，在那里，首个此类原型生长舱将为开发作物生产系统提供关键性见解，这些系统可用于在未来的月球基地栖息地和火星任务中种植此类作物。\n\n甜蜜的太空草莓\n\n草莓是正在考虑用于太空飞行的少数甜味水果之一，它营养丰富、芳香怡人且能自花授粉。\n\n位于佛罗里达州的美国宇航局肯尼迪航天中心的研究人员正在在类似飞行环境的生长舱中种植草莓，以评估其作为太空作物的潜力，而美国宇航局在澳大利亚研究委员会太空植物卓越中心的合作伙伴也在帮助拓展有关太空草莓的知识。\n\n美国宇航局肯尼迪航天中心、墨尔本大学和西澳大利亚大学的研究人员最近将一种野生草莓与美国宇航局的主要草莓品种进行了对比测试，候选品种“Delizz”进行比较，以观察哪种品种在模拟太空条件下生长得更好。\n\n根据9月发表在《空间研究中的生命科学》杂志上的一项研究，Delizz和野生草莓结出的果实大不相同。Delizz结出硕大的红色果实，而野生草莓则因隐性基因突变而结出小小的黄色果实。\n\n但外表并不是一切。从种子开始种植时，野生草莓的花蕾、花朵和果实数量是Delizz的两倍。然而，最终NASA的选择仍位居榜首，因为野生草莓长出了太多的匍匐茎，会占用宝贵的太空舱空间。\n\n黄瓜前景看好\n\n许多作物已经在太空中种植，但迄今为止还没有一种来自葫芦科。黄瓜可能是第一个。\n\n在黄瓜等作物能够种植并在太空中食用，它们必须经过大量测试。由美国宇航局资助的研究人员最近评估了黄瓜在太空飞行条件下的生长、产量和营养情况。\n\n根据8月份发表在《园艺科学》杂志上的一项研究，研究人员发现，虽然这些植物表现出一些叶片变大的迹象，但它们持续不断地结出可食用的果实。\n\n提供各种作物，例如黄瓜等植物，不仅有益于宇航员的饮食和心理健康，还能增加植物生物多样性，从而提高作物在长期任务中成功种植的可能性。\n\n为太空飞行增添滋味\n\n香草可以为太空生活增添滋味，将寡淡的食物变得鲜美可口。\n\n柠檬罗勒是一种具有柑橘香味和味道的可食用香草，目前正在美国宇航局肯尼迪航天中心的测试中取得长足进展。\n\n研究人员报告称，柠檬罗勒已通过初步的空间作物测试，并成功完成了种子消毒，这是在太空飞行前必须进行的步骤，以去除种子上的微生物。柠檬罗勒的后续步骤包括评估其在植物枕中的生长情况，植物枕可以在空间站上容纳植物。\n\n菜单疲劳很快就会成为宇航员的一个问题，但柠檬罗勒等新鲜香草有助于改变将包装餐食转化为新颖且令人满意的食物，为人类在太空中的健康和表现提供支持。\n\n生物与物理科学部\n\nNASA的生物与物理科学部利用太空环境开展在地球上无法进行的研究，从而开创科学发现并推动探索。在极端条件下研究生物和物理现象，使研究人员能够推进在太空走得更远、停留更久所需的基础科学知识，同时造福地球上的生命。"
     }
   ],
   "translationUsage": {
     "date": "2026-12-11",
-    "characters": 44862
+    "characters": 49977
   }
 }
