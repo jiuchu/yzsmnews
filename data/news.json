@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:17:15.280Z",
+  "updatedAt": "2026-12-11T05:56:33.619Z",
   "items": [
     {
       "id": "d98285c2749294",
@@ -67,7 +67,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
+      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
     },
     {
       "id": "6009f4d4aef6f9",
@@ -120,7 +120,7 @@
       "contentFetchedAt": "2026-12-10T12:17:21.821Z",
       "contentFetchAttemptAt": "2026-12-10T12:17:21.821Z",
       "translationPending": false,
-      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
+      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
     },
     {
       "id": "92b5534ef01ce3",
@@ -171,7 +171,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
+      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
     },
     {
       "id": "7b571f3a8b3be3",
@@ -671,7 +671,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
+      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
     },
     {
       "id": "aa19a9bfe8c2cd",
