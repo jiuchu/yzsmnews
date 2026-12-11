@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-11T00:17:15.213Z",
+  "updatedAt": "2026-12-11T03:17:15.280Z",
   "items": [
+    {
+      "id": "d98285c2749294",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+      "publishedAt": "2026-12-11T00:44:45.000Z",
+      "title": "NASA’s Voyager 1 Sending Data to Earth Again",
+      "titleOriginal": "NASA’s Voyager 1 Sending Data to Earth Again",
+      "summary": "On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and engineering data to ground antennas.",
+      "summaryOriginal": "On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and engineering data to ground antennas.",
+      "contentOriginal": "On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and engineering data to ground antennas.\n\nThe engineering data, or telemetry, that Voyager 1 is returning now provides details about the health of the spacecraft. The telemetry resumed coming to Earth after the team reset the flight data subsystem (FDS), which is an onboard computer that packages the spacecraft’s engineering and science data before it is transmitted to Earth. In addition, the team properly set the FDS state vectors, a list of settings that had become misconfigured, leading to an error that interrupted data transmission. The team is still investigating what caused the state vectors to become misconfigured.\n\nTwice before in the mission’s history — in 1981 and 2023 — Voyager 1 stopped sending data but continued to transmit a carrier signal. The issue happened for a different reason each time. To try to find a solution to the current issue, the team consulted documentation from both previous instances and were ultimately assisted by records from 1981 documenting how misconfigured state vectors had caused a communications interruption.\n\nThe mission team plans to command the spacecraft to transmit a full readout of the FDS memory to better assess what caused the state vectors to become misconfigured. While they work to confirm that Voyager 1 is healthy, they will keep the spacecraft in an operational mode in which it does not return science data.\n\nAnalyzing issues, even minor ones, with both Voyager spacecraft is a long process due to the probes’ distance from Earth. Voyager 1 is now one light-day from Earth, or the distance light can travel in 24 hours (16.1 billion miles or 25.9 billion kilometers). Commands are sent to the spacecraft through radio waves, a form of light, so the mission team waits a full day for their commands to reach the spacecraft, and another full day for a response to reach Earth. As a result, diagnosing the cause of the issue may take weeks or longer. Mission engineers, who have successfully kept humanity’s farthest-flung spacecraft on their journey for 49 years, are used to working with these challenges as Voyager 1 traverses interstellar space.",
+      "category": "深空探测",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/one-light-day/1LD-Voyager-One-Light-Day-Social-Graphics_Shine-Bright--Web-Hero-copy%202-thumbnail.jpg?w=2000&h=1125&fit=clip",
+      "content": "",
+      "translationPending": true,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-11T03:17:15.280Z"
+    },
+    {
+      "id": "b2a8aef7e20907",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/people/christopher-teubert/",
+      "publishedAt": "2026-12-11T00:10:14.000Z",
+      "title": "Christopher Teubert",
+      "titleOriginal": "Christopher Teubert",
+      "summary": "Christopher Teubert is the Lead for the Diagnostics & Prognostics Group at NASA Ames’ Intelligent Systems Division and builds Diagnostic Technologies for Moon Base systems. With 13+ years at NASA, his work focuses on safety-critical diagnostics, system prognostics, and anomaly response.",
+      "summaryOriginal": "Christopher Teubert is the Lead for the Diagnostics & Prognostics Group at NASA Ames’ Intelligent Systems Division and builds Diagnostic Technologies for Moon Base systems. With 13+ years at NASA, his work focuses on safety-critical diagnostics, system prognostics, and anomaly response.",
+      "contentOriginal": "Diagnostics and Prognostics Group Lead\n\nFollow Chris\n\nChristopher Teubert is the Lead for the Diagnostics & Prognostics Group at NASA Ames’ Intelligent Systems Division and builds Diagnostic Technologies for Moon Base systems. With 13+ years at NASA, his work focuses on safety-critical diagnostics, system prognostics, and anomaly response. Chris is the software lead and a key contributor to ProgPy (2024 NASA Software of the Year), and currently serves as the project lead for the Unknown Fault Isolation Technologies (UFIT) project in NASAs Moon Base program.\n\nChris is passionate about building reliable, interpretable, and mission-ready autonomy — and mentoring the next generation of space systems engineers and researchers along the way.",
+      "category": "行星科学",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/chris-teubert.jpg?w=128",
+      "content": "",
+      "translationPending": true,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-11T03:17:15.280Z"
+    },
     {
       "id": "30748f08d72380",
       "source": "NASA",
@@ -791,44 +825,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-01T15:17:12.981Z"
-    },
-    {
-      "id": "6121335bd5a3bf",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "publishedAt": "2026-11-27T14:22:00.000Z",
-      "title": "美国宇航局NG-25任务将开启开创性的太空作物研究",
-      "titleOriginal": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "summary": "NASA的实验，包括首个太空作物生产系统，将搭乘诺斯罗普·格鲁曼公司为该机构执行的第25次商业补给服务任务前往国际空间站。美国宇航局生物与物理科学部的研究将推进有益于地球生命和未来探索的研究，拓展对太空作物和人类健康的认识。",
-      "summaryOriginal": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health.",
-      "contentOriginal": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.\n\nInvestigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health.\n\nGroundbreaking space crops\n\nAstronauts will need sustainable sources of food to travel farther and stay longer in space. To help understand how crop production works in microgravity, NASA is launching a novel space crops experiment.\n\nThe new prototype growth chamber will provide critical insights for developing safe, nutritious, and reliable crop production systems for future Moon Base habitats and Mars missions. Knowledge gained from the space crop production system also could help inform agricultural practices such as vertical farming and indoor growing systems.\n\nResearchers will use this investigation to validate the system’s water delivery and volume optimization technology aboard the space station.\n\nTiny brain models aboard station\n\nA precision health investigation is the next step toward enabling long-duration studies of human brain tissues in space.\n\nThe research builds on a previous investigation that sent small, lab-grown models of the human brain, called miBrains, to the space station. This experiment will validate a miniature fluid-handling system designed to mix, deliver, and maintain the nutrient-rich liquid needed to keep the tissues alive.\n\nResearchers could use the findings to help identify potential neurological risks associated with spaceflight and develop strategies to protect astronaut health. It also may advance human tissue research and neurological disease modeling on Earth.\n\nBiological & Physical Sciences Division\n\nNASA’s Biological and Physical Sciences Division pioneers scientific discovery and enables exploration by using space environments to conduct investigations not possible on Earth. Studying biological and physical phenomena under extreme conditions allows researchers to advance the fundamental scientific knowledge required to go farther and stay longer in space, while also benefitting life on Earth.",
-      "category": "生命支持",
-      "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg?w=1920&h=1080&fit=clip&crop=faces%2Cfocalpoint",
-      "content": "NASA的实验，包括首个太空作物生产系统，将搭乘诺斯罗普·格鲁门公司为该机构执行的第25次商业补给服务任务前往国际空间站。\n\nNASA生物与物理科学部的研究将推进有益于地球生命和未来探索的研究，拓展对太空作物和人类健康的认识。开创性的太空作物\n\n宇航员需要可持续的食物来源，才能飞得更远，在太空中停留更久。为了帮助了解作物在微重力条件下是如何生长的，美国宇航局正在开展一项新颖的空间作物实验。\n\n新型原型栽培箱将为开发安全、营养和可靠的作物生产系统提供关键性见解，以用于未来的月球基地栖息地和火星任务。从空间作物生产系统获得的知识也有助于为垂直农业和室内种植系统等农业实践提供参考。\n\n研究人员将利用这项研究来验证该系统在空间站上的供水和水量优化技术。\n\n空间站上的微型大脑模型\n\n精准健康研究是实现长期太空任务的下一步。对人类脑组织在太空中的研究。\n\n这项研究建立在先前的研究基础上，该研究将名为miBrains的实验室培养的人脑小型模型送往空间站。该实验将验证一种微型流体处理系统，该系统旨在混合、输送和维持保持组织存活所需的富含营养的液体。\n\n研究人员可以利用这些发现来帮助识别潜在的与太空飞行相关的神经系统风险，并制定保护宇航员健康的策略。它还可能推动地球上的人体组织研究和神经疾病建模。\n\n生物与物理科学部\n\nNASA的生物与物理科学部利用太空环境开展在地球上无法进行的调查，从而引领科学发现并推动探索。研究极端条件下的生物和物理现象，使研究人员能够推进在太空走得更远、停留更久所需的基础科学知识，同时也能造福地球上的生命。",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-11-27T15:17:17.805Z"
-    },
-    {
-      "id": "6a4931111e4d64",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/ammb-stig-seminar-30-nov-2026/",
-      "publishedAt": "2026-11-27T12:03:00.000Z",
-      "title": "AMMB STIG研讨会，2026年11月30日",
-      "titleOriginal": "AMMB STIG Seminar, 30 Nov 2026",
-      "summary": "用于科学和探索的月球射电干涉仪（MoonRISE）演讲嘉宾Saptarshi Bandyopadhyay、Alex Hegedus和Marin Anderson研讨会链接待定",
-      "summaryOriginal": "Moon Radio Interferometer for Science and Exploration (MoonRISE) Speakers Saptarshi Bandyopadhyay, Alex Hegedus, and Marin Anderson Seminar Connection TBA",
-      "contentOriginal": "AMMB STIG Seminar, 30…\n\nProgram Analysis Group (PhysPAG)Science GroupsMeetingsCosmic PathfindersScience GapsEarly Career Workshops\n\nLocation\n\nVirtual\n\nDates\n\n30 November 202611:00am PT / 2:00pm ET\n\nCommunity\n\nAMMB STIG\n\nType\n\nSeminar\n\nMoon Radio Interferometer for Science and Exploration (MoonRISE)\n\nSpeakers\n\nSaptarshi Bandyopadhyay, Alex Hegedus, and Marin Anderson\n\nSeminar Connection\n\nTBA\n\nNews Straight to Your Inbox\n\nSubscribe to your community email news list\n\nWe will never share your email address.",
-      "category": "行星科学",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/non-stellem-assets/banner_wt-home-adbox-eagle.jpg?w=1536&h=1200&fit=clip",
-      "content": "AMMB STIG研讨会，30…\n\n项目分析小组（PhysPAG）科学小组会议宇宙先驱科学缺口早期职业研讨会\n\n地点\n\n线上\n\n日期\n\n2026年11月30日太平洋时间上午11:00 / 美国东部时间下午2:00\n\n社区\n\nAMMB STIG\n\n类型\n\n研讨会\n\n用于科学和探索的月球射电干涉仪（MoonRISE）\n\n演讲嘉宾\n\nSaptarshi Bandyopadhyay、Alex Hegedus 和 Marin Anderson\n\n研讨会链接\n\n待定\n\n新闻直达您的收件箱\n\n订阅您的社区电子邮件新闻列表\n\n我们绝不会分享您的电子邮件地址。",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-11-27T12:17:14.554Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-11",
-    "characters": 49977
+    "characters": 49996
   }
 }
