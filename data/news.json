@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:17:12.985Z",
+  "updatedAt": "2026-12-11T12:17:13.068Z",
   "items": [
     {
       "id": "d98285c2749294",
@@ -16,7 +16,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-11T03:17:15.280Z"
+      "lastTranslationAttemptAt": "2026-12-11T12:17:13.068Z"
     },
     {
       "id": "b2a8aef7e20907",
@@ -33,7 +33,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-11T03:17:15.280Z"
+      "lastTranslationAttemptAt": "2026-12-11T12:17:13.068Z"
     },
     {
       "id": "30748f08d72380",
@@ -67,7 +67,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
+      "lastTranslationAttemptAt": "2026-12-11T12:17:13.068Z"
     },
     {
       "id": "6009f4d4aef6f9",
@@ -120,7 +120,7 @@
       "contentFetchedAt": "2026-12-10T12:17:21.821Z",
       "contentFetchAttemptAt": "2026-12-10T12:17:21.821Z",
       "translationPending": false,
-      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
+      "lastTranslationAttemptAt": "2026-12-11T12:17:13.068Z"
     },
     {
       "id": "92b5534ef01ce3",
@@ -171,7 +171,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
+      "lastTranslationAttemptAt": "2026-12-11T12:17:13.068Z"
     },
     {
       "id": "7b571f3a8b3be3",
@@ -671,7 +671,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-11T05:56:33.619Z"
+      "lastTranslationAttemptAt": "2026-12-11T12:17:13.068Z"
     },
     {
       "id": "aa19a9bfe8c2cd",
