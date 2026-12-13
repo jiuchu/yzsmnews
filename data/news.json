@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:17:28.855Z",
+  "updatedAt": "2026-12-13T18:17:21.255Z",
   "items": [
     {
       "id": "a4fb16929aff2f",
@@ -84,7 +84,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-13T12:17:12.592Z"
+      "lastTranslationAttemptAt": "2026-12-13T18:17:21.255Z"
     },
     {
       "id": "d98285c2749294",
@@ -756,7 +756,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-13T12:17:12.592Z"
+      "lastTranslationAttemptAt": "2026-12-13T18:17:21.255Z"
     },
     {
       "id": "aa19a9bfe8c2cd",
@@ -828,7 +828,7 @@
     }
   ],
   "translationUsage": {
-    "date": "2026-12-13",
-    "characters": 49982
+    "date": "2026-12-14",
+    "characters": 31533
   }
 }
