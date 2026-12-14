@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-14T14:18:01.212Z",
+  "updatedAt": "2026-12-14T15:17:20.654Z",
   "items": [
+    {
+      "id": "9cc9f502a4d09a",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "publishedAt": "2026-12-14T14:44:48.000Z",
+      "title": "NASA Data to Discovery Challenge",
+      "titleOriginal": "NASA Data to Discovery Challenge",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "summaryOriginal": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "contentOriginal": "2 min read\n\nNASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes. While each study was designed to address its own unique question, together the studies could yield more insights than anticipated. Because OSDR records follow shared ontologies and metadata formats, data from different studies can be compared, combined, and reanalyzed to reveal findings that no single experiment was built to find.\n\nThe NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions. The challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists.\n\nThe challenge has two tracks. Teams can submit to either or both tracks, depending on which mission-relevant outcomes their findings address.\n\nPrecision Health Track: Find biomarkers, predictive models, or countermeasure targets that improve individual risk assessment and resilience in spaceflight.\n\nSpace Crops Track: Uncover genetic, environmental, or systems-level insights that improve the reliability, nutrition, or yield of crops grown on long missions.\n\nAward: $380,000 in prizes\n\nPhase 1 Submission Open Date: December 10, 2026\n\nPhase 1 Submission Deadline: February 23, 2027\n\nFor more information including rules, eligibility, and registration, visit: https://osdr.datatodiscoverychallenge.com/",
+      "category": "行星科学",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
+      "content": "",
+      "translationPending": true,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-14T15:17:20.654Z"
+    },
     {
       "id": "74b6d1800b94b0",
       "source": "ESA",
@@ -810,23 +827,6 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-04T12:17:14.567Z"
-    },
-    {
-      "id": "c12d7204a6f88f",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/exoplanet-catalog/hd-112987-b/",
-      "publishedAt": "2026-12-03T23:08:33.000Z",
-      "title": "HD 112987 b",
-      "titleOriginal": "HD 112987 b",
-      "summary": "HD 112987 b是一颗围绕A型恒星运行的气态巨行星。它的质量是木星的8. 48个木星质量，它绕恒星一周需要1.5年，距离恒星1. 距离其恒星 1.64 个天文单位。该行星的发现于 2026 年宣布。",
-      "summaryOriginal": "HD 112987 b is a gas giant exoplanet that orbits a -type star. Its mass is 8. 48 Jupiters, it takes 1. 5 years to complete one orbit of its star, and is 1. 64 AU from its star. Its discovery was announced in 2026.",
-      "contentOriginal": "HD 112987…\n\nExoplanet FactsTypes of ExoplanetsStarsWhat is the Universe\n\nThe Big QuestionsAre We Alone?Can We Find Life?The Habitable ZoneWhy We SearchTarget Star Catalog\n\nDiscoveries DashboardHow We Find and CharacterizeMissionsExoplanet Catalog\n\nThe ExoplaneteersExoplanet Travel Bureau5 Ways to Find a PlanetStrange New WorldsUniverse of MonstersGalaxy of Horrors‘The Lost Universe’ game\n\nStoriesFeaturesBlog\n\nMultimediaGlossaryEyes on ExoplanetsGet InvolvedExoplanet Watch\n\nExoplanet Exploration ProgramNASA Exoplanet Science Institute\n\nDiscover More Topics From NASA\n\nSearch for Life\n\nStars\n\nUniverse\n\nBlack Holes",
-      "category": "地外生命",
-      "image": "https://science.nasa.gov/wp-content/uploads/2023/06/dusty-universe.png?w=320",
-      "content": "HD 112987…\n\n系外行星小知识系外行星的类型恒星什么是宇宙\n\n重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录\n\n发现仪表板我们如何发现和描述任务系外行星目录\n\n系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏\n\n故事专题博客多媒体术语表关注系外行星参与其中系外行星观测\n\n系外行星探索计划NASA系外行星科学研究所\n\n探索更多来自NASA的主题\n\n寻找生命\n\n恒星\n\n宇宙\n\n黑洞",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-04T00:17:14.462Z"
     }
   ],
   "translationUsage": {
