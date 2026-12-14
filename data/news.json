@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:17:20.654Z",
+  "updatedAt": "2026-12-14T18:17:20.874Z",
   "items": [
     {
       "id": "9cc9f502a4d09a",
@@ -44,15 +44,15 @@
       "publishedAt": "2026-12-14T11:01:38.000Z",
       "title": "宜居世界观测站特别兴趣小组研讨会，2026年12月16日",
       "titleOriginal": "Habitable Worlds Observatory SIG Seminar, 16 Dec 2026",
-      "summary": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
+      "summary": "本次研讨会将介绍项目办公室、CSIT的最新动态以及近期与HWO相关的工作。",
       "summaryOriginal": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
       "contentOriginal": "Habitable Worlds Observatory…\n\nProgram Analysis Group (PhysPAG)Science GroupsMeetingsCosmic PathfindersScience GapsEarly Career Workshops\n\nHabitable Worlds Observatory Science Interest Group\n\nLocation\n\nVirtual\n\nDates\n\n16 December 202610:00 am PT / 1:00 pm ET\n\nCommunity\n\nHWO SIG\n\nType\n\nSeminar\n\nThis seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.\n\nAgenda\n\nSeminar Connection\n\nNews Straight to Your Inbox\n\nSubscribe to your community email news list\n\nWe will never share your email address.",
       "category": "地外生命",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/non-stellem-assets/banner_wt-home-adbox-eagle.jpg?w=1536&h=1200&fit=clip",
-      "content": "",
-      "translationPending": true,
-      "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-14T12:17:20.249Z"
+      "content": "宜居世界观测台……\n\n项目分析小组（PhysPAG）科学小组会议宇宙探路者科学鸿沟早期职业研讨会\n\n宜居世界观测台科学兴趣小组\n\n地点\n\n线上\n\n日期\n\n2026年12月16日太平洋时间上午10:00 / 美国东部时间下午1:00\n\n社区\n\nHWO SIG\n\n类型\n\n研讨会\n\n本次研讨会将介绍项目办公室、CSIT 的最新动态以及近期与 HWO 相关的工作。\n\n议程\n\n研讨会链接新闻直接发送到您的收件箱\n\n订阅您的社区电子邮件新闻列表\n\n我们绝不会分享您的电子邮件地址。",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-14T18:17:20.874Z"
     },
     {
       "id": "a4fb16929aff2f",
@@ -137,7 +137,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-14T09:17:22.546Z"
+      "lastTranslationAttemptAt": "2026-12-14T18:17:20.874Z"
     },
     {
       "id": "d98285c2749294",
@@ -809,7 +809,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-14T09:17:22.546Z"
+      "lastTranslationAttemptAt": "2026-12-14T18:17:20.874Z"
     },
     {
       "id": "aa19a9bfe8c2cd",
@@ -830,7 +830,7 @@
     }
   ],
   "translationUsage": {
-    "date": "2026-12-14",
-    "characters": 50000
+    "date": "2026-12-15",
+    "characters": 32159
   }
 }
