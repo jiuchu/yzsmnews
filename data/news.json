@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-14T09:17:22.546Z",
+  "updatedAt": "2026-12-14T12:17:20.249Z",
   "items": [
+    {
+      "id": "6556a43b183220",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/habitable-worlds-observatory-sig-seminar-16-dec-2026/",
+      "publishedAt": "2026-12-14T11:01:38.000Z",
+      "title": "宜居世界观测站特别兴趣小组研讨会，2026年12月16日",
+      "titleOriginal": "Habitable Worlds Observatory SIG Seminar, 16 Dec 2026",
+      "summary": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
+      "summaryOriginal": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
+      "contentOriginal": "Habitable Worlds Observatory…\n\nProgram Analysis Group (PhysPAG)Science GroupsMeetingsCosmic PathfindersScience GapsEarly Career Workshops\n\nHabitable Worlds Observatory Science Interest Group\n\nLocation\n\nVirtual\n\nDates\n\n16 December 202610:00 am PT / 1:00 pm ET\n\nCommunity\n\nHWO SIG\n\nType\n\nSeminar\n\nThis seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.\n\nAgenda\n\nSeminar Connection\n\nNews Straight to Your Inbox\n\nSubscribe to your community email news list\n\nWe will never share your email address.",
+      "category": "地外生命",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/non-stellem-assets/banner_wt-home-adbox-eagle.jpg?w=1536&h=1200&fit=clip",
+      "content": "",
+      "translationPending": true,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-14T12:17:20.249Z"
+    },
     {
       "id": "a4fb16929aff2f",
       "source": "NASA",
@@ -808,27 +825,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-04T00:17:14.462Z"
-    },
-    {
-      "id": "bbe40107c55b5b",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/exoplanet-catalog/hip-88962-b/",
-      "publishedAt": "2026-12-03T23:08:32.000Z",
-      "title": "HIP 88962 b",
-      "titleOriginal": "HIP 88962 b",
-      "summary": "HIP 88962 b是一颗围绕A型恒星运行的气态巨行星。它的质量是木星的4. 83个木星质量，它绕恒星一周需要19.3年，距离恒星6. 距离其恒星 6.15 个天文单位。该行星的发现于2026年宣布。",
-      "summaryOriginal": "HIP 88962 b is a gas giant exoplanet that orbits a -type star. Its mass is 4. 83 Jupiters, it takes 19. 3 years to complete one orbit of its star, and is 6. 15 AU from its star. Its discovery was announced in 2026.",
-      "contentOriginal": "HIP 88962…\n\nExoplanet FactsTypes of ExoplanetsStarsWhat is the Universe\n\nThe Big QuestionsAre We Alone?Can We Find Life?The Habitable ZoneWhy We SearchTarget Star Catalog\n\nDiscoveries DashboardHow We Find and CharacterizeMissionsExoplanet Catalog\n\nThe ExoplaneteersExoplanet Travel Bureau5 Ways to Find a PlanetStrange New WorldsUniverse of MonstersGalaxy of Horrors‘The Lost Universe’ game\n\nStoriesFeaturesBlog\n\nMultimediaGlossaryEyes on ExoplanetsGet InvolvedExoplanet Watch\n\nExoplanet Exploration ProgramNASA Exoplanet Science Institute\n\nDiscover More Topics From NASA\n\nSearch for Life\n\nStars\n\nUniverse\n\nBlack Holes",
-      "category": "地外生命",
-      "image": "https://science.nasa.gov/wp-content/uploads/2023/06/dusty-universe.png?w=320",
-      "content": "HIP 88962…\n\n系外行星小知识系外行星的类型恒星什么是宇宙\n\n重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录\n\n发现仪表板我们如何发现和描述任务系外行星目录\n\n系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏\n\n故事专题博客多媒体术语表关注系外行星参与其中系外行星观测\n\n系外行星探索计划NASA系外行星科学研究所\n\n探索更多来自NASA的主题\n\n寻找生命\n\n恒星\n\n宇宙\n\n黑洞",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-04T00:17:14.462Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-14",
-    "characters": 49947
+    "characters": 50000
   }
 }
