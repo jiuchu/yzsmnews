@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-15T21:17:12.630Z",
+  "updatedAt": "2026-12-16T00:17:14.387Z",
   "items": [
     {
       "id": "5afab52ddb0400",
       "source": "NASA",
       "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
       "publishedAt": "2026-12-15T14:49:30.000Z",
-      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "title": "多媒体：美国宇航局在太阳系边缘发现新结构",
       "titleOriginal": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos.",
+      "summary": "在其任务的头六个月里，美国宇航局的IMAP（星际成像与加速探测器）发现了关于日光层形状的新结构和细节。日光层是太阳形成的一个巨型风向袋状气泡，它保护着我们的太阳系免受充满宇宙的、会破坏DNA的危险辐射和粒子的侵害。",
       "summaryOriginal": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos.",
       "contentOriginal": "Multimedia: NASA Finds New…\n\n2 min read\n\nDuring the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos.\n\nThe data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.\n\nLaunched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. These findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on December 8.\n\nLearn more about IMAP’s discoveries: https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/\n\nTo view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video\n\nCredits\n\nRelated Articles\n\nNASA Article\n\nLearn more about IMAP’s science discoveries.\n\nFilament Visualization\n\nView and download the filament visualization.\n\nDiscover More Topics From NASA\n\nEarth Information Center\n\nNASA Hyperwall\n\nVisualizations for Museums and Planetariums\n\nVisualizations for Educators",
       "category": "深空探测",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip",
-      "content": "",
-      "translationPending": true,
-      "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-15T15:17:16.492Z"
+      "content": "多媒体：NASA发现新的……\n\n阅读时长 2 分钟\n\n在其任务的头六个月里，美国宇航局的IMAP（星际成像与加速探测器）发现了关于日球层形状的新结构和细节。日球层是由太阳形成的一个巨型风向袋状气泡，它保护我们的太阳系免受充满宇宙的、会破坏DNA的危险辐射和粒子的侵害。\n\n这些数据揭示了类似……的结构被称为“细丝”的纤细结构，这表明日球层的边缘呈扇形，并且会随着时间的推移而变化。这些观测结果还使先前已识别结构的细节更加清晰，为我们提供了有关日球层尾部以及围绕日球层的星际磁场的见解。此外，这些结果还以前所未有的精确度确定了我们在局部恒星邻域中的位置。精度，表明我们位于两片星际云汇聚之处。\n\nIMAP 于 2025 年发射，从距离地球一百万英里、朝向太阳的拉格朗日点 1 的位置绘制日球层的图谱。IMAP 的这些发现于 12 月 8 日在美国地球物理联盟在旧金山举行的 2026 年年会上的多场会议上进行了汇报。\n\n进一步了解IMAP的发现：https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/\n\n要观看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网页浏览器\n\n鸣谢\n\n相关文章\n\nNASA 文章\n\n进一步了解IMAP的科学发现。\n\n细丝可视化\n\n查看并下载细丝可视化图。\n\n探索更多来自NASA的主题地球信息中心\n\nNASA 超大显示墙\n\n面向博物馆和天文馆的可视化\n\n面向教育工作者的可视化内容",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-16T00:17:14.387Z"
     },
     {
       "id": "22ac06cfca3a2a",
@@ -188,7 +188,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-15T18:17:16.349Z"
+      "lastTranslationAttemptAt": "2026-12-16T00:17:14.387Z"
     },
     {
       "id": "d98285c2749294",
@@ -831,6 +831,6 @@
   ],
   "translationUsage": {
     "date": "2026-12-16",
-    "characters": 47024
+    "characters": 49988
   }
 }
