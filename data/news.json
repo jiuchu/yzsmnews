@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-17T19:46:35.733Z",
+  "updatedAt": "2026-12-17T21:17:22.868Z",
   "items": [
+    {
+      "id": "8ebd8785719e80",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/3d-resources/apollo-17-lunar-geology-tools/",
+      "publishedAt": "2026-12-17T20:15:24.000Z",
+      "title": "阿波罗 17 号月球地质工具",
+      "titleOriginal": "Apollo 17 Lunar Geology Tools",
+      "summary": "现在，您可以3D打印出宇航员兼地质学家哈里森·施密特（Harrison Schmitt）所使用的阿波罗17号月球地质工具的专属高品质展示级复制品！NASA专门为阿波罗17号任务设计了工具，用于从月球采集岩石和土壤样本。",
+      "summaryOriginal": "Now you can 3D print your very own display-quality replicas of the Apollo 17 lunar geology tools used by astronaut and geologist Harrison Schmitt! NASA designed tools specifically for the Apollo 17 mission to collect rock and soil samples from the moon.",
+      "contentOriginal": "Now you can 3D print your very own display-quality replicas of the Apollo 17 lunar geology tools used by astronaut and geologist Harrison Schmitt! NASA designed tools specifically for the Apollo 17 mission to collect rock and soil samples from the moon. These are six of the tools that were essential to carrying out mission geology objectives and making groundbreaking discoveries on the Moon.\n\nDrive tube\n\nDec 17, 2026\n\n(2.22 MB)\n\nExtension handle\n\n(5.85 MB)\n\nHammer\n\n(5.52 MB)\n\nRake\n\n(25.76 MB)\n\nScoop\n\n(20.82 MB)\n\nTongs\n\n(22.90 MB)",
+      "category": "行星科学",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/3d/resources/printable/apollo-17-lunar-geology-tools/preview.jpg?w=1187&h=800&fit=clip",
+      "content": "现在，您可以3D打印出宇航员兼地质学家哈里森·施密特（Harrison Schmitt）所使用的阿波罗17号月球地质工具的专属展示级复制品！NASA专门为阿波罗17号任务设计了工具，用于采集月球岩石和土壤样本。以下是六种工具，它们对于实现任务的地质学目标以及在月球上取得突破性发现至关重要。\n\n取样管\n\n12月17日，2026\n\n(2.22 MB)\n\n加长手柄\n\n(5.85 MB)\n\n锤子\n\n(5.52 MB)\n\n耙子\n\n(25.76 MB)\n\n铲子\n\n(20.82 MB)\n\n钳子\n\n(22.90 MB)",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-17T21:17:22.868Z"
+    },
     {
       "id": "f2ab13646aafce",
       "source": "NASA",
@@ -40,17 +57,17 @@
       "source": "NASA",
       "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/hwo-target-of-opportunity-sag-launched/",
       "publishedAt": "2026-12-17T13:47:46.000Z",
-      "title": "HWO Target of Opportunity SAG Launched",
+      "title": "HWO 机会目标 SAG 已启动",
       "titleOriginal": "HWO Target of Opportunity SAG Launched",
-      "summary": "NASA’s Astrophysics Division has approved of the formation of a new Habitable Worlds Observatory Target of Opportunity Science Analysis Group (HWO ToO SAG).",
+      "summary": "美国宇航局天体物理学分部已批准成立一个新的宜居世界观测站机会目标科学分析小组（HWO ToO SAG）。",
       "summaryOriginal": "NASA’s Astrophysics Division has approved of the formation of a new Habitable Worlds Observatory Target of Opportunity Science Analysis Group (HWO ToO SAG).",
       "contentOriginal": "HWO Target of Opportunity SAG…\n\nProgram Analysis Group (PhysPAG)Science GroupsMeetingsCosmic PathfindersScience GapsEarly Career Workshops\n\n17 December 2026\n\nDear PhysCOS Community,\n\nWe are pleased to announce the formation of the Habitable Worlds Observatory (HWO) Target of Opportunity (ToO) Science Analysis Group, through the Physics of the Cosmos (PhysCOS) Program Office.\n\nThe HWO ToO SAG will analyze the expected science return as a function of response time across a broad spectrum of transient astrophysical phenomena. Specifically, the group will:\n\nEvaluate Science Return vs. Response Time: Summarize the scientific payoff for key transient cases—including heavy-element origins, stellar evolution and extreme deaths, supermassive black hole signatures (such as TDEs and QPEs), strongly lensed transients, and fundamental physics tests—across varying follow-up timescales.\n\nIdentify Science & Technology Gaps: Explore precursor science needs, spacecraft operational constraints, and capability drivers to prioritize HWO technology development.\n\nDeliver a Community-Vetted Report: Produce a final report for NASA Headquarters (also made publicly available via the PhysCOS website and arXiv) balancing high-risk, high-reward strategies with foundational transient science.\n\nHow to Get Involved\n\nMembership is open to all active scientists across the PhysCOS, COR, ExEP, and broader astrophysics communities, and we welcome broad representation across institutions, disciplines, and career stages.\n\nJoin the Mailing List & View the Charter: Visit the HWO ToO SAG webpage to read the full Terms of Reference and subscribe to the email notification list for updates.\n\nUpcoming Virtual Meetings: All SAG meetings will be held virtually to organize writing tasks and discuss science cases. Details for our inaugural kickoff meeting will be distributed shortly via the SAG email list.\n\nHWO ToO SAG Co-Chairs\n\nNicole Lloyd-Ronning, Los Alamos National Lab, lloyd-ronning@lanl.govDave Coulter, Space Telescope Science Institute, dcoulter@stsci.edu\n\nNews Straight to Your Inbox\n\nSubscribe to your community email news list\n\nWe will never share your email address.",
       "category": "地外生命",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/non-stellem-assets/banner_wt-home-adbox-eagle.jpg?w=1536&h=1200&fit=clip",
       "content": "",
-      "translationPending": true,
+      "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-17T15:17:13.978Z"
+      "lastTranslationAttemptAt": "2026-12-17T21:17:22.868Z"
     },
     {
       "id": "a0926a337270f0",
@@ -805,27 +822,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-08T18:17:12.727Z"
-    },
-    {
-      "id": "8dd3b13003b19f",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
-      "publishedAt": "2026-12-08T17:45:19.000Z",
-      "title": "“好奇”号拍摄的“米舍莫夸”丘全景图",
-      "titleOriginal": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
-      "summary": "描述：2025年5月29日，即该任务的第4554个火星日（或称“火星日”），美国宇航局的“好奇”号火星车拍摄到了这座名为“米舍·莫夸”的孤丘。该丘陵估计高650英尺（200米）。在全景图的最右侧，是一座被称为“科迪勒拉”的独立丘陵，它与",
-      "summaryOriginal": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall. On the far right-hand side of the panorama is a separate butte nicknamed “Cordillera” separated by the",
-      "contentOriginal": "Curiosity’s Panorama of…\n\nDownloads\n\nCuriosity’s Panorama of ‘Mishe Mokwa’ Butte\n\nPNG (74.41 MB)\n\nDescription\n\nNASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall. On the far right-hand side of the panorama is a separate butte nicknamed “Cordillera” separated by the broad valley, “Valle Grande,” through which Curiosity is traveling.\n\nFor this panorama, Curiosity used its Mastcam to snap 29 individual images, which were stitched together after being sent back to Earth. The color has been adjusted to match lighting conditions as the human eye would see them on Earth.\n\nCuriosity was built by NASA’s Jet Propulsion Laboratory, which is managed by Caltech in Pasadena, California. JPL leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of NASA’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates Mastcam.\n\nTo learn more about Curiosity, visit:\n\nDiscover More Topics From Photojournal\n\nPhotojournal\n\nSearch Photojournal\n\nPhotojournal’s Latest Content\n\nFeedback",
-      "category": "行星科学",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26807/PIA26807.png?w=1536&h=1536&fit=clip",
-      "content": "“好奇”号的……全景图\n\n下载\n\n“好奇”号拍摄的“米谢·莫夸”丘全景图\n\nPNG（74.41 MB）\n\n描述\n\n2025年5月29日，即该任务的第4554个火星日（或称“索尔”），美国宇航局的“好奇”号火星车拍摄到了这座名为“米舍·莫夸”的孤山的景象。该丘陵估计高650英尺（200米）。全景图的最右侧是另一座被称为……的孤山。“科迪勒拉”被宽阔的“大峡谷”分隔开来，好奇号正穿过这条峡谷。\n\n为了拍摄这张全景图，“好奇”号使用其桅杆相机拍摄了29张单幅图像，这些图像在传回地球后被拼接在一起。颜色已进行调整，以匹配人眼在地球上所见的照明条件。\n\n“好奇”号由美国宇航局喷气推进实验室制造，该实验室由由位于加利福尼亚州帕萨迪纳的加州理工学院负责。喷气推进实验室代表位于华盛顿的美国宇航局科学任务理事会领导该任务，这是美国宇航局火星探索计划组合项目的一部分。位于圣地亚哥的马林空间科学系统公司（Malin Space Science Systems）负责制造和操作桅杆相机。\n\n如需了解有关“好奇”号的更多信息，请访问：\n\n在《图片日报》中探索更多主题\n\n图片新闻\n\n搜索《图片期刊》\n\n《图片日报》的最新内容\n\n反馈",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-08T18:17:12.727Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-18",
-    "characters": 47646
+    "characters": 49795
   }
 }
