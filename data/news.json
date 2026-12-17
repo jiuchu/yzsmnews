@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-17T18:17:19.450Z",
+  "updatedAt": "2026-12-17T19:46:35.733Z",
   "items": [
+    {
+      "id": "f2ab13646aafce",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/moon/daily-moon-guide/faq-2/",
+      "publishedAt": "2026-12-17T19:17:38.000Z",
+      "title": "常见问题FAQ",
+      "titleOriginal": "FAQ",
+      "summary": "关于美国宇航局（NASA）《每日月球指南》的疑问，在此为您解答。",
+      "summaryOriginal": "Your questions about NASA's Daiy Moon Guide, answered.",
+      "contentOriginal": "Why are no sites highlighted on the Moon map?\n\nDuring the new Moon phase and thinnest crescent phases, you will not see any sites highlighted because all (or almost all) of the Moon’s Earth-facing side will be in shadow.\n\nWhy do you ask for my hemisphere?\n\nThe Moon looks different depending on your location on the globe. Sites appear “flipped” between the northern and southern hemispheres.\n\nWhat type of telescope or binoculars should I use? Do I need a device?\n\nGood news: the Moon’s proximity and brightness make it a great viewing object, even with your unaided eyes! If you choose to use an observing device, myriad factors might go into your decision, including how you will be using the device, what you will be viewing, and your budget if you are purchasing new equipment. We recommend consulting the many excellent guides on astronomy websites about what to look for in binoculars or telescopes.\n\nWhy can’t I spin the Moon around?\n\nBecause of tidal locking, only the near side of the Moon is ever visible from Earth. This viewing guide shows a view of the Moon from Earth on a specific day.\n\nHow do I look up a specific date?\n\nClick on the calendar button to the left of today’s date to choose a different day of the current year.\n\nHow do you determine which sites are best for a particular viewing mode?\n\nOur “recommended” sites are based on visibility, how easy they are to find, and how interesting they may be for viewers. You can also see many other sites that should be visible on your date by clicking on “all.”",
+      "category": "行星科学",
+      "image": "",
+      "content": "为什么月球地图上没有突出显示任何地点？\n\n在新月和最细的月牙阶段，您不会看到任何高亮显示的地点，因为月球朝向地球的一面全部（或几乎全部）都处于阴影中。\n\n为什么你们要询问我所在的半球？\n\n根据您在全球上的位置，月亮看起来会有所不同。在北半球和南半球之间，观测点看起来是“颠倒”的。\n\n哪种类型的我应该使用望远镜还是双筒望远镜？我需要使用观测设备吗？\n\n好消息：月球离我们很近，亮度很高，因此即使不用任何辅助工具，也能用肉眼很好地观赏它！如果您选择使用观测设备，那么您的决定可能受到诸多因素的影响，包括您将如何使用该设备、您将观测什么，以及如果您要购买新设备，您的预算是多少。我们建议您咨询众多天文网站上有关使用双筒望远镜或天文望远镜时应注意什么的优秀指南。\n\n为什么我不能让月球旋转？\n\n由于潮汐锁定，从地球上只能看到月球的近侧。本观测指南展示了在特定日期从地球上看到的月球景象。\n\n如何查找特定日期？\n\n点击今日日期左侧的日历按钮，选择该月的另一天。本年度。\n\n你们如何确定哪些景点最适合特定观赏模式？\n\n我们的“推荐”地点是根据可见性、易于找到的程度以及对观赏者来说可能有多有趣来确定的。您还可以点击“全部”，查看在您所选日期应该可见的许多其他景点。",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-17T19:46:35.733Z"
+    },
     {
       "id": "6647ef55655b9c",
       "source": "NASA",
@@ -47,7 +64,7 @@
       "contentOriginal": "Mission OverviewRover ComponentsMars Rock SamplesWhere is Perseverance?Ingenuity Mars HelicopterMission Updates\n\nOverviewObjectivesInstruments Highlights Exploration Goals\n\nPerseverance Raw ImagesImagesVideosAudioMore Resources\n\nMars Perseverance RoverMars Curiosity RoverMars Reconnaissance OrbiterMars OdysseyMore Mars Missions\n\nWritten by Margaret Deahn, Ph.D. candidate at Purdue University\n\nDec. 7, 2026\n\nIn August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one year before the rover began its ascent, a group of Mars 2020 scientists worked together to map the rock units of the rim and place them in their regional context.\n\nHow do over 30 scientists make a map together? First, we divide Jezero crater’s rim into 36 quadrangles or “quads.” To help keep us organized, we informally name each quad after an Earth-based national park or preserve. We assemble a team of mappers to draw contacts (or boundaries between different rock types) in the individual quads, and a group of three Mapping Specialists to compile the individual quads into one big file. The Mapping Lead then carefully edits the contacts to be consistent across all 36 quads, writes descriptions for each rock type, and finalizes the geologic map.\n\nOur geologic map represents the materials we are observing from orbit (Figure a, in the accompanying graphic). However, the rim of Jezero crater is very eroded, and scientists are interested in how different rock outcrops investigated by the rover may be connected to one another. Therefore, we created a more simplified “interpreted bedrock map” (Figure b in the above graphic), including nine rock units that recorded the formation of both Jezero crater itself and the Isidis basin, the last giant impact on Mars. We also find evidence of rock units that may be even older than the Isidis basin, which would make them the oldest in-place bedrock ever explored on any planet. The rover’s science team is currently using these maps to locate regions of interest for in situ analysis and sampling for potential future return to Earth via Mars Sample Return.\n\nIf you’re interested in learning more about the crater rim mapping effort and those who helped make it possible, please check out the recently published research article, “Mapping the Western Jezero Crater Rim From Orbit: Connections to Regional Geologic Units and Context for Exploration by the Mars 2020 Perseverance Rover.”\n\nWant to read more posts from the Perseverance team? Visit Mission Updates\n\nWant to read more posts from the Perseverance team?\n\nWant to learn more about Perseverance’s science instruments? Visit the Science Instruments page\n\nWant to learn more about Perseverance’s science instruments?\n\nExplore More\n\nPerseverance Update: When Hearing Hoofbeats, Think… Zebras\n\nSols 5091-5096: The Little Camera That Could\n\nCuriosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science\n\nDiscover More Topics From NASA\n\nAll Mars Resources\n\nExplore this collection of Mars images, videos, resources, PDFs, and toolkits. Discover valuable content designed to inform, educate, and inspire,…\n\nRover Basics\n\nEach robotic explorer sent to the Red Planet has its own unique capabilities driven by science. Many attributes of a…\n\nMars Exploration Science\n\nMars Perseverance Rover\n\nThe Mars Perseverance rover is the first leg the Mars Sample Return Campaign’s interplanetary relay team. Its job is to…",
       "category": "行星科学",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
-      "content": "任务概览\n漫游车组件\n火星岩石样本\n“毅力”号在哪里？“机智”号火星直升机任务最新动态\n\n概览目标仪器亮点探索目标\n\n“毅力”号原始图像图像视频音频更多资源\n\n“毅力”号火星车“好奇”号火星车火星勘测轨道器“奥德赛”号火星探测器更多火星任务\n\n作者：玛格丽特·迪恩，普渡大学博士候选人\n\n2026年12月7日\n\n8月2024年，美国宇航局的“2020火星任务”毅力号火星车开始穿越杰泽罗陨石坑的边缘。但在着陆车开始攀爬之前，团队需要一张背景地图，以帮助他们确定着陆车需要调查的重点目标。在漫游车开始攀爬约一年之前，一群“2020火星”任务的科学家共同绘制了环形山边缘的岩石单元图，并将它们置于其所在区域的背景中。\n\n如何30多名科学家如何共同绘制一张地图？首先，我们将耶泽罗陨石坑的边缘划分为36个四边形，或称“四边形区”。为了便于管理，我们非正式地以地球上的国家公园或保护区的名字来命名每个象限。我们组建了一支制图员团队，负责在各个象限中绘制接触带（或不同岩性之间的边界），并组建了一支由三名制图专家组成的团队，负责将各个象限汇编成一张大文件。然后，制图负责人仔细编辑接触关系，确保所有36个象限的接触关系一致，为每种岩石类型撰写描述，并完成地质图。\n\n我们的地质图代表了我们从轨道上观察到的物质（随附图中的图a）。然而，耶泽罗陨石坑的边缘受到严重侵蚀，科学家们对火星车所调查的不同岩石露头可能相互关联。因此，我们绘制了一张更加简化的“解释性基岩图”（上图中的图 b），其中包含九个岩石单元，它们记录了耶泽罗陨石坑本身和伊西迪斯盆地（火星上最后一次巨型撞击）的形成过程。我们还发现了可能比伊斯基德盆地还要古老的岩石单元的证据，这将使它们成为迄今为止所探索的最古老的原位基岩。火星车的科学团队目前正在使用这些地图来定位感兴趣的区域，以便进行原位分析和采样，未来有望通过“火星样品返回”计划将样品带回地球。\n\n如果您有兴趣进一步了解陨石坑边缘测绘工作以及为这项工作做出贡献的人员，请参阅最近发表的研究文章《从轨道：与区域地质单元的联系以及“火星2020”毅力号火星车探索的背景。”\n\n想阅读更多来自“毅力”号团队的文章吗？请访问任务最新动态\n\n想阅读更多来自“毅力”号团队的文章吗？\n\n想了解更多关于“毅力”号科学仪器的信息吗？访问“科学仪器”页面\n\n想进一步了解“毅力”号的科学仪器吗？\n\n探索更多“毅力”号最新消息：听到蹄声时，要想到……斑马\n\n第5091-5096个火星日：有能力的小相机\n\n“好奇”号博客，第5084至5090个火星日：一个充满精彩科学内容的感恩节计划\n\n探索更多来自NASA的主题\n\n所有火星资源\n\n探索这个火星图像、视频、资源、PDF和工具包的合集。探索旨在提供信息、教育和启发……的宝贵内容。\n\n漫游车基础知识\n\n每个被送往红色星球的机器人探测器具备由科学驱动的独特能力。……的许多属性\n\n火星探索科学\n\n“毅力”号火星车\n\n“毅力号”火星车是火星样品返回计划星际接力团队的第一棒。它的任务是……",
+      "content": "任务概览\n\n漫游车组件\n\n火星岩石样本\n\n“毅力”号在哪里？“机智”号火星直升机任务最新动态\n\n概览目标仪器亮点探索目标\n\n“毅力”号原始图像图像视频音频更多资源\n\n“毅力”号火星车“好奇”号火星车火星勘测轨道器“奥德赛”号火星探测器更多火星任务\n\n作者：玛格丽特·迪恩，普渡大学博士候选人\n\n2026年12月7日\n\n8月2024年，美国宇航局的“2020火星任务”毅力号火星车开始穿越杰泽罗陨石坑的边缘。但在着陆车开始攀爬之前，团队需要一张背景地图，以帮助他们确定着陆车需要调查的重点目标。在漫游车开始攀爬约一年之前，一群“2020火星”任务的科学家共同绘制了环形山边缘的岩石单元图，并将它们置于其所在区域的背景中。\n\n如何30多名科学家如何共同绘制一张地图？首先，我们将耶泽罗陨石坑的边缘划分为36个四边形，或称“四边形区”。为了便于管理，我们非正式地以地球上的国家公园或保护区的名字来命名每个象限。我们组建了一支制图员团队，负责在各个象限中绘制接触带（或不同岩性之间的边界），并组建了一支由三名制图专家组成的团队，负责将各个象限汇编成一张大文件。然后，制图负责人仔细编辑接触关系，确保所有36个象限的接触关系一致，为每种岩石类型撰写描述，并完成地质图。\n\n我们的地质图代表了我们从轨道上观察到的物质（随附图中的图a）。然而，耶泽罗陨石坑的边缘受到严重侵蚀，科学家们对火星车所调查的不同岩石露头可能相互关联。因此，我们绘制了一张更加简化的“解释性基岩图”（上图中的图 b），其中包含九个岩石单元，它们记录了耶泽罗陨石坑本身和伊西迪斯盆地（火星上最后一次巨型撞击）的形成过程。我们还发现了可能比伊斯基德盆地还要古老的岩石单元的证据，这将使它们成为迄今为止所探索的最古老的原位基岩。火星车的科学团队目前正在使用这些地图来定位感兴趣的区域，以便进行原位分析和采样，未来有望通过“火星样品返回”计划将样品带回地球。\n\n如果您有兴趣进一步了解陨石坑边缘测绘工作以及为这项工作做出贡献的人员，请参阅最近发表的研究文章《从轨道：与区域地质单元的联系以及“火星2020”毅力号火星车探索的背景。”\n\n想阅读更多来自“毅力”号团队的文章吗？请访问任务最新动态\n\n想阅读更多来自“毅力”号团队的文章吗？\n\n想了解更多关于“毅力”号科学仪器的信息吗？访问“科学仪器”页面\n\n想进一步了解“毅力”号的科学仪器吗？\n\n探索更多“毅力”号最新消息：听到蹄声时，要想到……斑马\n\n第5091-5096个火星日：有能力的小相机\n\n“好奇”号博客，第5084至5090个火星日：一个充满精彩科学内容的感恩节计划\n\n探索更多来自NASA的主题\n\n所有火星资源\n\n探索这个火星图像、视频、资源、PDF和工具包的合集。探索旨在提供信息、教育和启发……的宝贵内容。\n\n漫游车基础知识\n\n每个被送往红色星球的机器人探测器具备由科学驱动的独特能力。……的许多属性\n\n火星探索科学\n\n“毅力”号火星车\n\n“毅力号”火星车是火星样品返回计划星际接力团队的第一棒。它的任务是……",
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-17T18:17:19.450Z"
@@ -805,29 +822,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-08T18:17:12.727Z"
-    },
-    {
-      "id": "f36e29ddc93f25",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/gallery/moon-base-envisioned-futures/",
-      "publishedAt": "2026-12-08T02:04:33.000Z",
-      "title": "月球基地展望未来",
-      "titleOriginal": "Moon Base Envisioned Futures",
-      "summary": "美国宇航局兰利研究中心的高级概念实验室制作了这些图像，以可视化美国宇航局月球基地的未来。这些图像并非旨在规定实施方式、方法或范围。相反，它们的目的是通过人类在月球南极地区长期驻留可能开展的活动类型来激发公众的想象力。",
-      "summaryOriginal": "The Advanced Concepts Lab at NASA’s Langley Research Center developed these images to visualize the future of NASA’s Moon Base. These images are not meant to prescribe implementation, approach, or scope. Rather, they are meant to inspire the public with the types of activities that an enduring human presence in the lunar South Pole region might enable.",
-      "contentOriginal": "The Advanced Concepts Lab at NASA’s Langley Research Center developed these concept renderings to visualize the future of the Moon Base. These images are not meant to prescribe implementation, approach, or scope. Rather, they are meant to illustrate the types of activities that an enduring human presence in the lunar South Pole region might enable.",
-      "category": "行星科学",
-      "image": "",
-      "content": "美国宇航局兰利研究中心的高级概念实验室制作了这些概念效果图，以可视化月球基地的未来。这些图像并非旨在规定实施方式、方法或范围。相反，它们旨在说明人类长期驻留月球南极地区可能开展的活动类型。",
-      "contentTranslationPending": false,
-      "contentFetchedAt": "2026-12-08T03:17:36.415Z",
-      "contentFetchAttemptAt": "2026-12-08T03:17:36.415Z",
-      "translationPending": false,
-      "lastTranslationAttemptAt": "2026-12-08T03:17:35.768Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-18",
-    "characters": 39313
+    "characters": 47646
   }
 }
