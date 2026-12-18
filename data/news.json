@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-18T18:17:17.083Z",
+  "updatedAt": "2026-12-18T21:17:41.881Z",
   "items": [
+    {
+      "id": "49192e3bcbb29d",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "publishedAt": "2026-12-18T20:21:49.000Z",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "titleOriginal": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months.",
+      "summaryOriginal": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months.",
+      "contentOriginal": "3 min read\n\nAn upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.\n\nKnown as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be controlled, and methods to reduce the amount that boils off. These advancements are crucial for creating in-space propellant depots that could refuel spacecraft before they travel to the Moon, Mars, and beyond.\n\n“Demonstrating cryogenic fluid management in orbit is a pivotal step enabling the next steps in space exploration,” said Sean Kenny, acting manager of NASA’s Cryogenic Fluid Management Portfolio Project at the agency’s Marshall Space Flight Center in Huntsville, Alabama. “What excites us about LOXSAT is that it gives us our first opportunity to observe multiple technologies working together in the environment where propellant depots will operate, rather than in a lab or in a simulation. The data we collect will help define how exploration vehicles refuel and extend their missions for decades to come.”\n\nThe LOXSAT payload is integrated with a Rocket Lab Photon satellite bus spacecraft and will launch aboard the company’s Electron rocket. Launch is scheduled for late December from Rocket Lab’s Launch Complex 1 on New Zealand’s Mahia Peninsula.\n\nCryogenic propellants present numerous challenges. They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in the case of liquid oxygen. Eta Space engineers will use LOXSAT to evaluate several methods to reduce boiloff, including a refrigerator-like cryocooler and multiple layers of reflective insulation designed to shield the tank from solar and spacecraft heat.\n\nThe demonstration also will address the difficulty of moving propellant in microgravity, where liquids float and cling to surfaces. It will test three methods for transferring propellant between two internal tanks, using a mechanical pump, pressurizing the tank with helium gas, and heating the tank to increase pressure and drive fluid transfer. A camera inside the tank will capture video and images of how the propellant behaves, which will help Eta Space and NASA validate design and analysis models.\n\n“Handling super‑cold propellants in space is fundamentally different from doing it on the ground,” said Travis Belcher, NASA project manager for LOXSAT at NASA Marshall. “Without gravity, fluids behave in ways that challenge every part of the system. What’s unique about LOXSAT is that it brings these systems together in a coordinated way so we can see how they interact. Those insights could guide development of the hardware we’ll use for full-scale orbital refueling.”\n\nEta Space built LOXSAT as part of a NASA Tipping Point opportunity, a mechanism designed to accelerate commercially promising space technology on the verge of maturity. Companies contribute a minimum percent of project costs based on company size.\n\nNASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s Kennedy Space Center in Florida. The portfolio is part of NASA’s Advanced Research and Technology Division within the agency’s Research and Technology Mission Directorate.\n\nTo learn more about NASA’s advanced research, visit:\n\nShare\n\nDetails\n\nRelated Terms\n\nExplore More\n\nNASA’s HiCAM Project Advances Aircraft Manufacturing Technologies\n\nNASA Volunteers Tracked Artemis II, Could Help Future Missions\n\nFirst Portion of NASA Hybrid Jet Engine Project Yields Successes\n\nDiscover Related Topics\n\nResearch and Technology Mission Directorate\n\nSpace Travel Technology\n\nTechnology\n\nCryogenic Fluid Management (CFM)",
+      "category": "深空探测",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
+      "content": "",
+      "translationPending": true,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
+    },
     {
       "id": "ed5c7173337383",
       "source": "NASA",
@@ -101,7 +118,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "7ac3820801da3d",
@@ -118,7 +135,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T12:17:29.745Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "16e190267dbc3e",
@@ -135,7 +152,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T12:17:29.745Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "59da36207fcaf0",
@@ -152,7 +169,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "a0dcfa3d804bc7",
@@ -169,7 +186,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "9dea7460aee95d",
@@ -186,7 +203,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "728c482b4d9598",
@@ -203,7 +220,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "b5e4c4a2b4da81",
@@ -220,7 +237,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "0412fc0e3b1363",
@@ -237,7 +254,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "4d69429bf717cb",
@@ -254,7 +271,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "5d9cc8935e76bb",
@@ -271,7 +288,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "517ac4e57d784b",
@@ -288,7 +305,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "2de666f0bf9e2c",
@@ -305,7 +322,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "8ebd8785719e80",
@@ -630,7 +647,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "d98285c2749294",
@@ -770,7 +787,7 @@
       "contentFetchedAt": "2026-12-18T09:17:14.258Z",
       "contentFetchAttemptAt": "2026-12-18T09:17:14.258Z",
       "translationPending": true,
-      "lastTranslationAttemptAt": "2026-12-18T15:17:25.071Z"
+      "lastTranslationAttemptAt": "2026-12-18T21:17:41.881Z"
     },
     {
       "id": "92b5534ef01ce3",
@@ -805,23 +822,6 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-09T21:11:21.332Z"
-    },
-    {
-      "id": "e90a5c9444b120",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/goddard/etd/events/ccmpp/",
-      "publishedAt": "2026-12-09T20:32:19.000Z",
-      "title": "污染、涂层、材料和行星保护研讨会",
-      "titleOriginal": "Contamination, Coatings, Materials, and Planetary Protection Workshop",
-      "summary": "2028年NASA污染、涂层、材料和行星保护（CCMPP）研讨会将于2028年春季以线下和线上方式举行。本次多学科研讨会旨在促进太空任务的成功实施，免费向NASA各中心、业界、学术界、国际组织以及对该主题感兴趣的其他人士开放。",
-      "summaryOriginal": "The 2028 NASA Contamination, Coatings, Materials, and Planetary Protection (CCMPP) Workshop will be hosted in-person and virtually in spring 2028. This multidisciplinary workshop focused on fostering successful space missions is free of charge and open for attendance to NASA Centers, Industry, Academia, International Organizations, and others interested in the subject matter.",
-      "contentOriginal": "Contamination, Coatings,…\n\nCapabilitiesFacilitiescore Flight SystemsFlight Dynamics FacilityIn-space Servicing, Assembly, and Manufacturing (ISAM)\n\nThe Contamination, Coatings, Materials and Planetary Protection Workshop is focused on fostering successful space missions.\n\nThe 2028 NASA Contamination, Coatings, Materials, and Planetary Protection (CCMPP) Workshop will be hosted in-person and virtually in spring 2028.\n\nThis multidisciplinary workshop focused on fostering successful space missions is free of charge and open for attendance to NASA Centers, Industry, Academia, International Organizations, and others interested in the subject matter.\n\nThe CCMPP Workshop will include three days of cutting edge and thought-provoking presentations. This biannual workshop is invaluable in bringing together contamination, coatings, materials, and planetary protection engineers from all over the world to share knowledge collaborate on ideas, and examine new technologies for the betterment of space missions.\n\nContact us with any questions regarding the upcoming workshop in spring 2028.\n\nAbstract Topics\n\nAnalysis Methods\n\nMonitoring and Verification\n\nContamination Sources\n\nContamination Control Implementation Methods\n\nInstrumentation and Technology Applications\n\nContamination Analysis\n\nCleaning, Monitoring, and Verification Methods\n\nContamination Modeling\n\nEnvironmental Contamination Effects\n\nIn-Flight Contamination Mitigation\n\nContamination Characterization Methods\n\nPlume Analysis and Effects\n\nClean Room Implementation, Monitoring, and Maintenance\n\nLaunch Site Operations\n\nLessons Learned in Contamination\n\nMini-Tutorials or Demonstrations (suitable for WebEx presentation)\n\nThermal Control Surfaces\n\nAdvanced Aerospace Coatings\n\nThin Film Technologies\n\nMaterials\n\nAdditive Manufacturing\n\nMaterials Testing and Evaluation\n\nFailure Analysis and Characterization\n\nPlanetary Protection\n\nPP Sampling and Verification\n\nHardware Management and Sterile Processing\n\nBioburden Reducing Processes\n\nCoatings Technologies\n\nVacuum Deposition Coatings\n\nSpray Application Coatings\n\nOptical Coatings\n\nSpecial Purpose Paints\n\nCoatings Flight Experiments\n\nResearch and Development Efforts\n\nTesting and Qualification Efforts\n\nAdvancement of Application and Processing Techniques\n\nEmerging Innovative Materials and Nanotechnology in Coatings\n\nThermal/Optical Property Characterization Efforts\n\nCoatings on Past, Current, and Future NASA Missions\n\nLessons Learned in Coatings\n\nFailure Analysis of Aerospace Components\n\nNon-Destructive Evaluation Techniques\n\nLightweight Alloys\n\nStructural Alloys\n\nBearing and Lubrication Technologies\n\nRadiation Effects on Materials\n\nComposite Materials and Structures\n\nSurface Analysis\n\nPolymer Processing\n\nElectronic Packaging Materials\n\nHigh Temperature Materials\n\nVacuum Stability\n\nMetal Processing\n\nBrazing and Welding\n\nMechanical Testing\n\nLessons Learned in Materials\n\nSampling Techniques\n\nSampling Processing\n\nAseptic Processing\n\nBuilding Sterilizable Hardware\n\nCharacterizing Extremophiles\n\nPlanetary Protection Risk Analysis\n\nPlanetary Protection Modeling\n\nSample Return\n\nEffects of Radiation Exposure\n\nPlanetary Protection for Manned Missions\n\nBiobarriers and Preventing Recontamination\n\nBiofilm Prevention\n\nLessons Learned in Planetary Protection\n\nWorkshops",
-      "category": "行星科学",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/08/54661327971-54336d1472-o.jpg?w=1536",
-      "content": "污染、涂层……\n\n能力设施核心飞行系统飞行动力学设施在轨维修、组装和制造（ISAM）\n\n污染、涂层、材料和行星保护研讨会的重点是促进太空任务的成功。\n\n2028年NASA污染、涂层、材料和行星保护（CCMPP）研讨会将于春季以线下和线上方式举办。2028.\n\n本次多学科研讨会专注于促进成功的太空任务，免费举办，并向NASA各中心、业界、学术界、国际组织以及对该主题感兴趣的其他人士开放。\n\nCCMPP研讨会将包括为期三天的前沿和发人深省的专题报告。该研讨会每两年举办一次，对于汇聚污染、涂层、来自世界各地的材料和行星保护工程师齐聚一堂，分享知识，就各种想法开展合作，并研究新技术，以期改进太空任务。\n\n如果您对即将于2028年春季举行的研讨会有任何疑问，请与我们联系。\n\n摘要主题\n\n分析方法\n\n监测与核查\n\n污染源\n\n污染控制实施方法\n\n仪器仪表和技术应用\n\n污染分析\n\n清洁、监测和验证方法\n\n污染建模\n\n环境污染影响\n\n飞行中污染缓解\n\n污染表征方法\n\n羽流分析与影响\n\n洁净室实施、监测和维护\n\n发射场运营\n\n在污染方面吸取的经验教训\n\n迷你教程或演示（适合用于 WebEx 演示文稿）\n\n热控表面\n\n先进航空航天涂层\n\n薄膜技术\n\n材料\n\n增材制造\n\n材料测试和评估\n\n失效分析和表征\n\n行星保护\n\n行星保护采样和验证\n\n硬件管理和无菌处理\n\n生物负荷降低工艺\n\n涂层技术\n\n真空沉积涂层\n\n喷涂涂层光学涂层\n\n特种涂料\n\n涂层飞行试验\n\n研发工作\n\n测试和鉴定工作\n\n应用和加工技术的进步\n\n涂层领域的新兴创新材料和纳米技术\n\n热/光学性能表征工作\n\n过去、当前和未来NASA任务中的涂层\n\n涂层方面的经验教训\n\n航空航天失效分析部件\n\n无损检测技术\n\n轻质合金\n\n结构合金\n\n轴承和润滑技术\n\n辐射对材料的影响\n\n复合材料和结构\n\n表面分析\n\n聚合物加工\n\n电子封装材料\n\n高温材料\n\n真空稳定性\n\n金属加工\n\n钎焊和焊接\n\n力学测试\n\n材料方面的经验教训\n\n取样技术\n\n取样处理\n\n无菌处理\n\n制造可灭菌硬件\n\n鉴定嗜极微生物\n\n行星保护风险分析\n\n行星保护建模\n\n样本返回\n\n辐射照射的影响\n\n载人任务的行星保护\n\n生物屏障和防止再次沾染\n\n生物膜预防\n\n行星保护方面的经验教训\n\n研讨会",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-11T18:17:25.647Z"
     }
   ],
   "translationUsage": {
