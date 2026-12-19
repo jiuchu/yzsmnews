@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-18T22:04:56.591Z",
+  "updatedAt": "2026-12-19T00:17:15.271Z",
   "items": [
+    {
+      "id": "da6c098b378d8a",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/people/carlos-paradis/",
+      "publishedAt": "2026-12-18T23:23:39.000Z",
+      "title": "Carlos Paradis",
+      "titleOriginal": "Carlos Paradis",
+      "summary": "Dr. Carlos Paradis develops intelligent-systems technologies for aerospace applications at NASA Ames Research Center’s Intelligent Systems Division. He serves as Co-Principal Investigator (Co-PI) on MIRA (Multi-Modal Inspection, Reasoning, and Assessment), an effort within NASA’s Moon Base Surface Mobility Office.",
+      "summaryOriginal": "Dr. Carlos Paradis develops intelligent-systems technologies for aerospace applications at NASA Ames Research Center’s Intelligent Systems Division. He serves as Co-Principal Investigator (Co-PI) on MIRA (Multi-Modal Inspection, Reasoning, and Assessment), an effort within NASA’s Moon Base Surface Mobility Office.",
+      "contentOriginal": "Data Scientist, KBR, Inc. Contractor\n\nFollow Carlos\n\nDr. Carlos Paradis develops intelligent-systems technologies for aerospace applications at NASA Ames Research Center’s Intelligent Systems Division. He serves as Co-Principal Investigator (Co-PI) on MIRA (Multi-Modal Inspection, Reasoning, and Assessment), an effort within NASA’s Moon Base Surface Mobility Office. He also leads the research and development of a Moon Base power microgrid health-monitoring user interface technology demonstration as part of Glenn Research Center’s Computational Spacecraft Power Anomaly Recognition and Classification (C-SPARC) Early Career Initiative (ECI).\n\nWith more than six years as a NASA federal contractor, Carlos brings expertise in natural language processing, computer vision, model-based systems engineering, software architecture, and machine learning. He co-led KBR’s AI Evaluation Framework Internal Research and Development (IRAD) project, which focused on improving the reliability and trustworthiness of large language models. Previously, he supported the Earth Independent Office by delivering the Earth Independent Operations Language Fault Model. This model enables crew observations to inform automated fault-mode determination, which strengthens autonomous operations when Earth support is unavailable.\n\nHis work also extends to aviation, including several years of research and publications involving aviation safety reporting data. He created Kaona, a machine-learning-enabled tool for searching and curating safety narratives from aviation reporting databases. He also created Auna, a configuration-driven geospatial system that integrates multimodal mobility data, visualizes candidate aviation corridors, and supports scenario exploration and urban air-mobility simulation.\n\nIn recognition of his technical achievement, leadership, and contributions to trustworthy AI, spacecraft fault diagnostics, and lunar infrastructure, Carlos was named a KBR Employee of the Quarter.\n\nProspective interns and visiting students: I welcome inquiries from self-motivated students with strong background in text mining and computer vision. Please include ‘[MIRA]’ in your subject line so your email isn’t missed.\n\nContact\n\nLinks\n\nGoogle Scholar\n\nORCID\n\nAcademic Service\n\nNTRS",
+      "category": "行星科学",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/carlos-v-paradis.jpg?w=500",
+      "content": "",
+      "translationPending": true,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-19T00:17:15.271Z"
+    },
     {
       "id": "49192e3bcbb29d",
       "source": "NASA",
@@ -805,27 +822,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-10T21:17:20.566Z"
-    },
-    {
-      "id": "052623f9af2b1b",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
-      "publishedAt": "2026-12-09T20:34:54.000Z",
-      "title": "太空健康、癌症治疗、月球建筑是研究计划的重中之重",
-      "titleOriginal": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
-      "summary": "周三，第75次太空探索任务利用微重力环境研究了先进的健康监测、癌症治疗和月球建造技术，以促进地球内外领域的创新。",
-      "summaryOriginal": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth.",
-      "contentOriginal": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth. The International Space Station residents also serviced a pair of spacesuits and continued cargo duties throughout their shift.\n\nMonitoring astronaut health during a spaceflight is a key objective for NASA and its international parters to ensure successful missions to the Moon, Mars, and beyond. NASA flight engineer Anil Menon helped researchers evaluate portable diagnostic gear that can perform blood tests on spacecraft without returning samples to Earth for analysis. Menon activated the Acute Care Testing in Space (ACTIS) facility from the Canadian Space Agency (CSA) inside a portable glovebag. Next, he analyzed blood-related liquid samples then stowed them inside a multi-temperature incubator for refrigeration. Doctors are assessing ACTIS for use on future space missions.\n\nCSA flight engineer Joshua Kutryk focused his attention on the ASTRA study investigating therapy-resistant cancers. He first injected living cancer tissue samples with an experimental treatment inside the Kibo laboratory module’s Life Science Glovebox. Afterward, he stowed the samples inside an incubator before an upcoming imaging session using the KERMIT fluorescence microscope. Observations may inform the development of therapies for quicker, more effective cancer treatments.\n\nNASA flight engineer Luke Delaney activated the KERMIT microscope for the ASTRA-imaging session. Delaney also swapped out simulated moon dust hardware inside the Destiny laboratory module’s Microgravity Science Glovebox. The experiment tests a method to transform lunar dust into a foam that may support the strength and insulation for constructing sustainable lunar and Martian habitats.\n\nDelaney also joined fellow NASA flight engineer Jessica Watkins inside the Quest airlock and assembled two spacesuits to prepare for future spacewalks. Watkins earlier took inventory of medical supplies inside the Human Research Facility then swapped sample hardware between an experimental microscope and an incubator.\n\nStation commander Pyotr Dubrov and flight engineer Anna Kikina of Roscosmos partnered together inside the Progress 97 cargo spacecraft and organized its docking mechanism hardware. Kikina then pumped water from Progress 97 tanks into portable containers for transferring into the space station. Dubrov later sterilized and collected surface and air microbial samples for analysis to ensure cleanliness during biology research aboard the orbiting lab. Flight engineer Serey Teteryatnikov inspected Roscosmos segment hatch covers for wire protrusions, secured any exposed wires, and photographed the repair work for documentation.\n\nLearn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts.",
-      "category": "生命支持",
-      "image": "https://images-assets.nasa.gov/image/iss075e0301241/iss075e0301241~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "content": "周三，第75次长期驻留任务利用微重力环境研究了先进的健康监测、癌症治疗和月球建造技术，以促进地球内外领域的创新。国际空间站的宇航员还在整个轮班期间维护了一套宇航服，并继续执行货物装卸任务。\n\n在太空飞行期间监测宇航员的健康状况是美国宇航局及其国际合作伙伴的一个关键目标。合作伙伴，以确保成功执行前往月球、火星及更远星球的飞行任务。NASA 飞行工程师 Anil Menon 协助研究人员评估便携式诊断设备，该设备能够在航天器上进行血液检测，而无需将样本送回地球进行分析。梅农在一个便携式手套袋内启用了加拿大航天局（CSA）的“太空重症监护检测”（ACTIS）设施。接下来，他分析了与血液相关的液体，然后将样本放入多温培养箱中冷藏。医生们正在评估ACTIS是否可用于未来的太空任务。\n\n加拿大航天局飞行工程师Joshua Kutryk将注意力集中在研究耐药性癌症的ASTRA研究上。他首先在“希望”号实验舱的生命科学手套箱内，对活体癌组织样本注射了一种实验性药物。随后，他将在即将进行的成像工作之前，将样本放入培养箱中，然后使用KERMIT荧光显微镜进行成像。这些观察结果可能为开发更快、更有效的癌症治疗方法提供信息。\n\nNASA飞行工程师Luke Delaney为ASTRA成像工作启动了KERMIT显微镜。Delaney还更换了“命运”实验室舱微重力科学手套箱内的模拟月尘硬件，科学手套箱。该实验测试了一种将月球尘埃转化为泡沫的方法，这种泡沫可能为建造可持续的月球和火星栖息地提供强度和隔热性。\n\n德莱尼还与美国宇航局的飞行工程师同事杰西卡·沃特金斯一起进入了“探索”号气闸舱，并组装了两套宇航服，为今后的太空行走做好准备。沃特金斯此前对人类研究设施内的医疗用品进行了清点，随后，宇航员在实验显微镜和培养箱之间交换了样品硬件。\n\n空间站站长彼得·杜布罗夫和俄罗斯联邦航天局的飞行工程师安娜·基基娜在进步 MS-23号货运飞船内合作，整理了飞船的对接机构硬件。随后，基基娜将“进步 MS-23”号飞船储罐中的水抽入便携式容器，以便转移到空间站。杜布罗夫随后对收集了表面和空气微生物样本进行分析，以确保在轨道实验室上进行生物学研究期间的清洁度。飞行工程师谢列伊·捷捷廖尼科夫检查了俄罗斯航天局舱段的舱口盖，查看是否有电线凸出，固定了所有裸露的电线，并为维修工作拍照存档。\n\n请关注空间站博客、X 上的 @space_station 以及国际空间站，了解有关空间站活动的更多信息。Facebook 和 ISS Instagram 账号。",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-09T21:11:21.332Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-19",
-    "characters": 49986
+    "characters": 50000
   }
 }

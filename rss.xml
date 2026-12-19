@@ -5,9 +5,20 @@
     <link>https://jiuchu.github.io/yzsmnews/</link>
     <description>汇集 NASA、ESA 与中国国家航天局公开发布的宇宙生命、系外行星、行星科学、生命支持和深空探测动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:04:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:17:15 GMT</lastBuildDate>
     <atom:link href="https://jiuchu.github.io/yzsmnews/rss.xml" rel="self" type="application/rss+xml" />
     <managingEditor>noreply@jiuchu.top (宇宙生命)</managingEditor>
+    <item>
+      <title>Carlos Paradis</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/da6c098b378d8a.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/da6c098b378d8a.html</guid>
+      <pubDate>Fri, 18 Dec 2026 23:23:39 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[Dr. Carlos Paradis develops intelligent-systems technologies for aerospace applications at NASA Ames Research Center’s Intelligent Systems Division. He serves as Co-Principal Investigator (Co-PI) on MIRA (Multi-Modal Inspection, Reasoning, and Assessment), an effort within NASA’s Moon Base Surface Mobility Office.]]></description>
+      <content:encoded><![CDATA[<p>Data Scientist, KBR, Inc. Contractor</p><p>Follow Carlos</p><p>Dr. Carlos Paradis develops intelligent-systems technologies for aerospace applications at NASA Ames Research Center’s Intelligent Systems Division. He serves as Co-Principal Investigator (Co-PI) on MIRA (Multi-Modal Inspection, Reasoning, and Assessment), an effort within NASA’s Moon Base Surface Mobility Office. He also leads the research and development of a Moon Base power microgrid health-monitoring user interface technology demonstration as part of Glenn Research Center’s Computational Spacecraft Power Anomaly Recognition and Classification (C-SPARC) Early Career Initiative (ECI).</p><p>With more than six years as a NASA federal contractor, Carlos brings expertise in natural language processing, computer vision, model-based systems engineering, software architecture, and machine learning. He co-led KBR’s AI Evaluation Framework Internal Research and Development (IRAD) project, which focused on improving the reliability and trustworthiness of large language models. Previously, he supported the Earth Independent Office by delivering the Earth Independent Operations Language Fault Model. This model enables crew observations to inform automated fault-mode determination, which strengthens autonomous operations when Earth support is unavailable.</p><p>His work also extends to aviation, including several years of research and publications involving aviation safety reporting data. He created Kaona, a machine-learning-enabled tool for searching and curating safety narratives from aviation reporting databases. He also created Auna, a configuration-driven geospatial system that integrates multimodal mobility data, visualizes candidate aviation corridors, and supports scenario exploration and urban air-mobility simulation.</p><p>In recognition of his technical achievement, leadership, and contributions to trustworthy AI, spacecraft fault diagnostics, and lunar infrastructure, Carlos was named a KBR Employee of the Quarter.</p><p>Prospective interns and visiting students: I welcome inquiries from self-motivated students with strong background in text mining and computer vision. Please include ‘[MIRA]’ in your subject line so your email isn’t missed.</p><p>Contact</p><p>Links</p><p>Google Scholar</p><p>ORCID</p><p>Academic Service</p><p>NTRS</p><p><a href="https://www.nasa.gov/people/carlos-paradis/">核对官方原文</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
       <link>https://jiuchu.github.io/yzsmnews/news/49192e3bcbb29d.html</link>
@@ -524,17 +535,6 @@
       <category>行星科学</category>
       <description><![CDATA[NASA已选定a. i. solutions Inc.为该机构位于佛罗里达州的肯尼迪航天中心的月球基地运输办公室提供工程和任务运营支持。该办公室与商业供应商合作，提供建造和维持月球基地所需的设备和物资。]]></description>
       <content:encoded><![CDATA[<p>美国宇航局已选定a.i. solutions Inc.为该机构位于佛罗里达州的肯尼迪航天中心月球基地运输办公室提供工程和任务运营支持。该办公室与商业供应商合作，提供建造和维持月球基地所需的设备和物资。</p><p>月球基地运输工程支持（TENS）合同是一项固定价格、按工作量计费的任务订单，属于该公司与美国总务管理局签订的现有“综合服务增强版单一采购解决方案”合同。该任务订单的总潜在价值约为4580万美元。基本期限为1月4日（星期一）至9月 2027年9月30日。如果NASA行使所有四个为期一年的续约选项和最后一个为期两个月的续约选项，工作将持续到2031年11月29日。</p><p>根据TENS，肯尼迪航天中心将独立分析商业航天器及其载荷在发射和飞行过程中的表现。他们将审查航天器的设计和测试结果，以帮助NASA评估供应商是否能够满足每次运送的要求。</p><p>有关NASA及其机构计划的信息，请访问：</p><p>https://www.nasa.gov</p><p>-全文完-</p><p>James Gannon总部，华盛顿(202) 358‑1600james.h.gannon@nasa.gov肯纳·佩尔约翰逊航天中心， Houston281-483-5111kenna.m.pell@nasa.gov</p><p>分享</p><p>详情</p><p>相关术语</p><p><a href="https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>太空健康、癌症治疗、月球建筑是研究计划的重中之重</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/052623f9af2b1b.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/052623f9af2b1b.html</guid>
-      <pubDate>Wed, 09 Dec 2026 20:34:54 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>生命支持</category>
-      <description><![CDATA[周三，第75次太空探索任务利用微重力环境研究了先进的健康监测、癌症治疗和月球建造技术，以促进地球内外领域的创新。]]></description>
-      <content:encoded><![CDATA[<p>周三，第75次长期驻留任务利用微重力环境研究了先进的健康监测、癌症治疗和月球建造技术，以促进地球内外领域的创新。国际空间站的宇航员还在整个轮班期间维护了一套宇航服，并继续执行货物装卸任务。</p><p>在太空飞行期间监测宇航员的健康状况是美国宇航局及其国际合作伙伴的一个关键目标。合作伙伴，以确保成功执行前往月球、火星及更远星球的飞行任务。NASA 飞行工程师 Anil Menon 协助研究人员评估便携式诊断设备，该设备能够在航天器上进行血液检测，而无需将样本送回地球进行分析。梅农在一个便携式手套袋内启用了加拿大航天局（CSA）的“太空重症监护检测”（ACTIS）设施。接下来，他分析了与血液相关的液体，然后将样本放入多温培养箱中冷藏。医生们正在评估ACTIS是否可用于未来的太空任务。</p><p>加拿大航天局飞行工程师Joshua Kutryk将注意力集中在研究耐药性癌症的ASTRA研究上。他首先在“希望”号实验舱的生命科学手套箱内，对活体癌组织样本注射了一种实验性药物。随后，他将在即将进行的成像工作之前，将样本放入培养箱中，然后使用KERMIT荧光显微镜进行成像。这些观察结果可能为开发更快、更有效的癌症治疗方法提供信息。</p><p>NASA飞行工程师Luke Delaney为ASTRA成像工作启动了KERMIT显微镜。Delaney还更换了“命运”实验室舱微重力科学手套箱内的模拟月尘硬件，科学手套箱。该实验测试了一种将月球尘埃转化为泡沫的方法，这种泡沫可能为建造可持续的月球和火星栖息地提供强度和隔热性。</p><p>德莱尼还与美国宇航局的飞行工程师同事杰西卡·沃特金斯一起进入了“探索”号气闸舱，并组装了两套宇航服，为今后的太空行走做好准备。沃特金斯此前对人类研究设施内的医疗用品进行了清点，随后，宇航员在实验显微镜和培养箱之间交换了样品硬件。</p><p>空间站站长彼得·杜布罗夫和俄罗斯联邦航天局的飞行工程师安娜·基基娜在进步 MS-23号货运飞船内合作，整理了飞船的对接机构硬件。随后，基基娜将“进步 MS-23”号飞船储罐中的水抽入便携式容器，以便转移到空间站。杜布罗夫随后对收集了表面和空气微生物样本进行分析，以确保在轨道实验室上进行生物学研究期间的清洁度。飞行工程师谢列伊·捷捷廖尼科夫检查了俄罗斯航天局舱段的舱口盖，查看是否有电线凸出，固定了所有裸露的电线，并为维修工作拍照存档。</p><p>请关注空间站博客、X 上的 @space_station 以及国际空间站，了解有关空间站活动的更多信息。Facebook 和 ISS Instagram 账号。</p><p><a href="https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/">核对官方原文</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
