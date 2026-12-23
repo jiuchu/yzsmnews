@@ -5,9 +5,42 @@
     <link>https://jiuchu.github.io/yzsmnews/</link>
     <description>汇集 NASA、ESA 与中国国家航天局公开发布的宇宙生命、系外行星、行星科学、生命支持和深空探测动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:17:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:17:28 GMT</lastBuildDate>
     <atom:link href="https://jiuchu.github.io/yzsmnews/rss.xml" rel="self" type="application/rss+xml" />
     <managingEditor>noreply@jiuchu.top (宇宙生命)</managingEditor>
+    <item>
+      <title>美国宇航局的MoonFall月球无人机正在喷气推进实验室成型</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/3697408abb7ce8.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/3697408abb7ce8.html</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:09 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[受美国宇航局“机智”号火星直升机在红色星球上空进行的开创性飞行启发，该局位于南加州的喷气推进实验室正在推进一项向月球南极地区派遣一批飞行无人机的任务。]]></description>
+      <content:encoded><![CDATA[<p>阅读时长5分钟</p><p>受美国宇航局“机智”号火星直升机在红色星球上空进行的开创性飞行的启发，一项将一群飞行无人机送往月球南极地区的任务正在该局位于南加州的喷气推进实验室稳步推进。这项名为“月降”（MoonFall）的计划是“月球基地”（Moon Base）第一阶段的一部分，该基地将是人类在月球上的第一个前哨站。</p><p>自NASA于3月宣布MoonFall计划以来，2026年，一支由约140名JPL工程师和专家组成的团队一直在努力完善任务概念和无人机设计、建造原型、在真实和模拟环境中测试系统，以及规划硬件的建造。他们目前正在使用商用无人机进行飞行软件的实地测试。从现在起大约一年后，第一架MoonFall无人机将完成制造，并准备好进行环境测试，以确保它能够能够承受发射和着陆的严酷考验。</p><p>“这段时间过得飞快。JPL MoonFall 任务项目经理 Ray Baker 表示：“在如此短的时间内，我们从 2 月份时还只是一个雏形的概念发展到初步设计，再到制造硬件。” “现在我们正进入一个关键时期，我们迫不及待地想开始切割金属。”</p><p>到2028年底，三台三脚着陆器无人机（每架直径约6.6英尺（2米），高3.8英尺（1.2米））将飞往月球（第四架无人机将留在地球上作为备用）。该任务将搭乘蓝色起源公司的New Glenn火箭，从佛罗里达州的卡纳维拉尔角太空军基地发射。Firefly Aerospace的Elytra Dark航天器定制版将与火箭分离，并将无人机从地球轨道运送到月球，然后在距月球表面约22英里（35公里）的高空部署它们。每架重550磅（250公斤）的无人机将使用六个小型火箭发动机，自主降落在不同的战略要地。</p><p>然后，在一个月昼（约等于地球上的14天）的白天时段，无人机将进行多达四次抛物线跳跃，每架无人机的目标总行程约为3.1英里（5公里）。（它们的总续航里程将取决于它们在最初降落到地表时消耗的燃料量。）目标是展示MoonFall无人机在未来探索和科学事业中的可行性，同时将前所未见的图像和其他科学数据传回地球。</p><p>“它们将飞越并勘察我们无法通过宇航员或漫游车到达的地形，为月球基地，”喷气推进实验室该任务的副项目经理Autumn Lui表示。“我们称它们为无人机，因为它们将执行与地面无人机类似的功能，但实际上，它们本身就是小型航天器。”</p><p>虽然路线规划将在任务发射前完成，但无人机将依靠与“机智”号起飞和着陆所依赖的软件和算法类似的软件和算法。自主飞行，利用其导航和避险摄像头以及其他传感器在飞行中进行调整，并精准定位安全着陆点。</p><p>先进的简洁性</p><p>为了近距离观察月球表面，该任务将配备一个名为“月球行车记录仪”的新型摄像系统，该系统由喷气推进实验室开发，基于曾拍摄美国宇航局“毅力号”着陆过程的进入、下降和着陆摄像系统。火星上的漫游车。Lunar Dashcam配备10台超高清（2400万像素）摄像头，用于拍摄地貌的延时影像、绘制地图以及记录无人机推进器和着陆垫对月球表岩屑的影响，这些数据可为未来的登月任务提供支持。</p><p>此外，还将配备一台由加州理工学院（该学院代表NASA管理喷气推进实验室）研发并提供的地震仪，该地震仪是名为“熬过漫漫长夜”的有效载荷的一部分，低温航空电子设备生存技术月球实验，简称CASTLE。与无人机的其他仪器和电子设备不同，该独立系统能够承受月球夜间的极端低温。</p><p>MoonFall无人机还将搭载多台科学仪器。中子光谱仪系统将通过检测氢的丰度来帮助定位地表下的冰，而线性能量传递光谱仪II将监测辐射环境，收集数据，以帮助确保未来宇航员的安全。激光反射器阵列将用于导航、精确定位无人机以及潜在的地球物理学实验。</p><p>与此同时，该任务依靠的是商用现成计算机和电子设备，其现成的供应和低廉的成本使早期和频繁的硬件测试成为可能。这与喷气推进实验室在“机智”号上采取的方法相同。“我们正在利用那次成功的经验——我们在火星上用直升机所做的一切，”贝克说道。</p><p>团队努力在设计中尽量减少对活动部件的需求，例如选择固定天线和太阳能电池阵列。这些阵列将使无人机能够在每次跳跃后为电池充电。它们需要在大约72小时内再次起飞，因为随着月昼的推进，太阳的角度不断变化。</p><p>在第一个月昼即将结束、阳光逐渐消逝之际，当无人机耗尽推进剂时，任务团队将准备激活CASTLE。CASTLE的设计运行时间约为18个月，它将依靠自身的无线电设备和天线，在太阳再次升起时与地球直接通信。有了CASTLE，每架无人机的最终着陆点将有助于在南极建立美国持续存在。</p><p>如需了解有关MoonFall的更多信息，请访问：</p><p>-全文完-</p><p>媒体联系人</p><p>Melissa Pamer，喷气推进实验室，帕萨迪纳，Calif.626-314-4928melissa.pamer@jpl.nasa.gov</p><p>2026-103</p><p>分享</p><p>详情</p><p>相关术语</p><p>探索更多</p><p>美国宇航局的“好奇号”火星车成为运行时间最长的地表任务</p><p>美国宇航局“奥德赛”号传回的火星最后影像显示出布满陨石坑的地貌</p><p>美国宇航局（NASA）更新探索架构，使其与太空政策保持一致</p><p>探索更多来自NASA的主题</p><p>月球基地</p><p>PROMISE</p><p>阿尔忒弥斯</p><p>人类在太空</p><p><a href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/">核对官方原文</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>美国宇航局的“好奇号”火星车成为运行时间最长的地表探测任务</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/8599d398195cf5.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/8599d398195cf5.html</guid>
+      <pubDate>Wed, 23 Dec 2026 16:02:41 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[周三，美国宇航局的“好奇号”火星车打破了火星表面运行时间最长的任务纪录，并为迎接这一里程碑时刻自拍了一张照片。自2012年降落在盖尔陨石坑以来，这辆火星车已运行了5112个火星日，即索尔（一个火星日为24小时39分钟），比……多一个。]]></description>
+      <content:encoded><![CDATA[<p>阅读时长3分钟</p><p>周三，美国宇航局的“好奇号”火星车打破了火星表面运行时间最长的任务纪录，并在迎接这一里程碑之际拍了一张自拍照。自2012年降落在盖尔撞击坑以来，这辆火星车已运行了5112个火星日（即“索尔”，一个火星日为24小时39分钟），比美国宇航局的“机遇”号火星车在火星上的运行时间多出一天。</p><p>这张自拍分别于12月11日和12月17日拍摄，在“好奇号”任务的第5101个和第5106个火星日，这张自拍照片显示了覆盖着尘埃的火星车位于一个名为“瓦列格兰德”的山谷中，身后隐约可见一座名为“科迪勒拉”的孤山。“好奇号”最近在这个地点钻取了一份岩石样本，科学家们在这里发现了由结晶沉积物形成的米粒大小的薄片。</p><p>着陆两年后，好奇号开始攀登夏普山的低矮山麓，该山从盖尔撞击坑底部拔地而起，高出3英里（5公里）。在自拍的远处背景中，火山口的北缘透过地平线上的尘埃迷雾若隐若现。2026年8月26日，“好奇号”又创下了一项新纪录，其攀升高度达到了3281英尺（1公里）。</p><p>火星车的自拍并非易事。“好奇号”的自拍是用火星手持透镜成像仪（MAHLI）拍摄的，这台相机位于火星车的7英尺长（2.5米长）机械臂。可以把它想象成一根自拍杆，不过这根自拍杆需要摆出数十个位置才能拍摄到火星车的不同角度，正如这段视频所示。这段视频是由“好奇号”桅杆（或称“头部”）上的一台黑白相机拍摄的。</p><p>这张新的自拍照片由最初的57张图像组成，每张图像都需要机械臂移动一次，这些图像由MAHLI于12月11日拍摄，并在……拼接而成。地球。12月17日，火星车的桅杆相机（Mastcam）拍摄了第二组图像，以补全自拍照片顶部的景物。图像中的颜色经过调整，以匹配人眼在地球上看到的照明条件。</p><p>机械臂依靠制动机构来帮助控制其运动，近年来，位于南加州的美国宇航局喷气推进实验室的工程师们已将将机械臂的运动主要用于科学活动，从而减少这些刹车的磨损。距这辆火星车上次自拍已经过去了五年。</p><p>NASA JPL的火星车驾驶员约瑟夫·卡斯滕（Joseph Carsten）早在2012年就为“好奇号”的首次自拍设计了机械臂动作。为了拍摄这张最新的自拍，他调整了该过程，以减少火星车机械臂的磨损，将对刹车的需求降低到与正常工作一天相近的水平。科学操作。</p><p>“这组火星车自拍照极具标志性，也鼓舞人心。卡斯滕表示：“我能够从一开始就参与其中，见证‘好奇号’的各种迭代，将其适配到‘毅力号’上，现在又参与到最新版本的开发中，这是我职业生涯的一大亮点。” “‘好奇’号仍在收集有价值的数据，这证明了所有参与建造和操作‘好奇’号的人的努力。科学数据，目前已超过任何其他火星表面任务。”</p><p>喷气推进实验室（JPL）由位于加州帕萨迪纳的加州理工学院管理，该实验室制造了这辆火星车，并代表位于华盛顿的美国宇航局科学任务理事会领导该任务，这是美国宇航局火星探索计划组合的一部分。位于圣地亚哥的马林空间科学系统公司（Malin Space Science Systems）负责制造和操作MAHLI和桅杆相机。</p><p>如需了解有关“好奇”号的更多信息，请访问：</p><p>-结束-</p><p>媒体联系人</p><p>Andrew Good喷气推进实验室，帕萨迪纳， Calif.818-393-2433andrew.c.good@jpl.nasa.gov</p><p>Karen Fox / Molly Wasser华盛顿总部240-285-5155 / 240-419-1732karen.c.fox@nasa.gov / molly.l.wasser@nasa.gov</p><p>2026-102</p><p>分享</p><p>详情</p><p>相关术语</p><p>探索更多</p><p>NASA的MoonFall月球无人机正在喷气推进实验室成型</p><p>美国宇航局“奥德赛”号传回的火星最后影像显示出布满陨石坑的地貌</p><p>NASA的欧罗巴“欧罗巴快船”号在飞往木星冰冷卫星的途中拍摄了地球照片</p><p>探索更多来自美国宇航局的主题</p><p>“毅力”号火星车</p><p>这辆火星车及其空中搭档的任务是研究火星的地质，并寻找古代微生物的迹象……</p><p>SkyFall</p><p>NASA的火星SkyFall任务将借鉴“机智”号直升机的成功经验，派出三架飞行器……</p><p>火星探索科学</p><p>生命和宜居性判定火星的天体生物学潜力以及支配有机物和物理物质保存的……</p><p>火星</p><p>火星是距离太阳第四近的行星，也是第七大行星。它是我们所知的唯一一颗有生命存在的行星……</p><p><a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/">核对官方原文</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>低地轨道上的圣诞节</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/9a7fbc32d1b194.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/9a7fbc32d1b194.html</guid>
+      <pubDate>Wed, 23 Dec 2026 15:53:02 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[2026年12月17日，美国宇航局宇航员阿尼尔·梅农在X上发布了这张照片，并配文：“在近地轨道上，圣诞节的气氛越来越浓厚……” 国际空间站的宇航员们每90分钟绕地球一周，期间他们庆祝了感恩节、圣诞节、光明节、新年、生日和国定假日。]]></description>
+      <content:encoded><![CDATA[<p>2026年12月17日，美国宇航局宇航员阿尼尔·梅农在X上发布了这张照片，并配文：“在近地轨道上，圣诞节的气氛越来越浓厚……” 国际空间站的宇航员们每90分钟绕地球一周，期间庆祝了感恩节、圣诞节、光明节、新年、生日和国定假日。</p><p>图片来源：美国宇航局</p><p><a href="https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/">核对官方原文</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Latest updates: BepiColombo&#39;s arrival at Mercury</title>
       <link>https://jiuchu.github.io/yzsmnews/news/3ca53c14e317c9.html</link>
@@ -502,39 +535,6 @@
       <category>地外生命</category>
       <description><![CDATA[本次研讨会将介绍项目办公室、CSIT的最新动态以及近期与HWO相关的工作。]]></description>
       <content:encoded><![CDATA[<p>宜居世界观测台……</p><p>项目分析小组（PhysPAG）科学小组会议宇宙探路者科学鸿沟早期职业研讨会</p><p>宜居世界观测台科学兴趣小组</p><p>地点</p><p>线上</p><p>日期</p><p>2026年12月16日太平洋时间上午10:00 / 美国东部时间下午1:00</p><p>社区</p><p>HWO SIG</p><p>类型</p><p>研讨会</p><p>本次研讨会将介绍项目办公室、CSIT 的最新动态以及近期与 HWO 相关的工作。</p><p>议程</p><p>研讨会链接新闻直接发送到您的收件箱</p><p>订阅您的社区电子邮件新闻列表</p><p>我们绝不会分享您的电子邮件地址。</p><p><a href="https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/habitable-worlds-observatory-sig-seminar-16-dec-2026/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>美国宇航局与诺斯罗普·格鲁曼公司携手为“阿尔忒弥斯”计划提供额外动力</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/a4fb16929aff2f.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/a4fb16929aff2f.html</guid>
-      <pubDate>Sat, 12 Dec 2026 15:02:31 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>行星科学</category>
-      <description><![CDATA[为了帮助推进美国宇航局（NASA）计划于2028年再次载人重返月球表面，该机构于12月12日宣布，其正在与诺斯罗普·格鲁曼公司合作开发一个末级助推器，为阿尔忒弥斯月球任务提供额外的推进力和机动能力。]]></description>
-      <content:encoded><![CDATA[<p>为了推动NASA在2028年实现载人重返月球表面，该机构于12月12日宣布，正与诺斯罗普·格鲁曼公司合作开发一个末级，为阿耳特弥斯月球任务提供额外的推进力和机动能力。</p><p>“阿尔忒弥斯计划旨在建立一条重返月球的可持续路径，NASA必须抓住每一个可行机会，以加强架构并提升我们的美国人比中国先在月球表面着陆的机会，”美国宇航局局长贾里德·艾萨克曼表示。“我们的分析早已表明，让“猎户座”飞船更接近月球可以降低商业月球着陆器的操作复杂性，并提高任务成功的概率。通过推进助推级方案，我们在保持载人航天的安全性和可靠性的同时，增加了灵活性。要求。”</p><p>与之前的阿尔忒弥斯任务一样，宇航员将乘坐位于“猎户座”飞船内的美国宇航局SLS（太空发射系统）火箭升空。根据一种新方法，NASA 可以将诺斯罗普·格鲁曼公司的 CASTOR 30B 改型助推级连接到“猎户座”的欧洲服务舱上，以帮助将航天器送入绕月飞行的低月轨道，从而简化载人着陆系统的操作，同时降低要求。</p><p>撰文：将“猎户座”送入为着陆器操作优化的月球轨道，推进级可以减少与载人着陆系统交会和对接所需的复杂轨道转移机动。这种能力可以简化绕月飞行操作，提高推进剂余量，增强任务灵活性，并降低任务的整体复杂性和风险。</p><p>作为推动成果的努力之一，NASA进行了广泛的技术评估、任务分析和架构评估，以审查潜在的助推级方案，使“猎户座”能够在与着陆器对接之前进入低月轨道。</p><p>该机构确定，基于CASTOR的方法是登月计划的最佳选择。评估表明，该级火箭能够提供将“猎户座”送入低月轨道所需的性能，而无需对发动机或其运行方式进行重大改进。集成研究还表明，该级可以及时纳入现有的“阿耳特弥斯”架构和运营概念，以支持未来的登月任务。</p><p>诺斯罗普·格鲁曼公司还制定了一项生产和测试策略，能够满足该机构紧凑的时间表要求。在初始生产之后，NASA 和诺斯罗普·格鲁门公司将进行大量测试，以验证该级的设计和性能。该计划将包括一系列在常温和真空条件下的静态点火测试，以优化设计参数，并展示在类似飞行环境下的运行情况。</p><p>“我们花了数年时间评估如何加强和加速阿耳特弥斯计划的架构，我们的评估表明，将“猎户座”飞船置于低月球轨道是正确的长期解决方案。”NASA阿尔忒弥斯计划经理杰里米·帕森斯（Jeremy Parsons）表示。“在权衡了技术、成本和进度等因素后，我们确定这种末级助推器方案为我们的合作伙伴提供了实现任务的能力。在整个生产、测试和集成过程中，我们将与诺斯罗普·格鲁曼公司密切合作，以确保硬件符合NASA严格的载人在支持阿尔忒弥斯任务之前，必须满足载人航天飞行标准。”</p><p>NASA和诺斯罗普·格鲁曼公司正在通过一项分阶段的提案来支持末级助推器的研发。最初的工作重点将是采购长交期材料，并在该公司位于犹他州普罗蒙特里的工厂重启CASTOR生产线。后续工作将支持在2028年之前生产和交付多达10台发动机，包括测试、认证和飞行所需的单元。</p><p>诺斯罗普·格鲁曼公司正在其CASTOR发动机系列的基础上，提供满足国家安全、探索和发射需求的推进系统。</p><p>该机构此前曾宣布正在开展多项其他工作，以增加实现首次登月的方案选择。</p><p>作为创新和探索黄金时代的组成部分，NASA 将派遣阿尔忒弥斯宇航员在月球南极执行难度日益增加的任务，比以往任何时候都更深入地探索月球。除了通过月球任务带来经济效益并推动科学发现外，NASA 还将在月球表面建立人类的长期驻留，并在此基础上为首次载人火星任务奠定基础。</p><p>进一步了解阿尔忒弥斯计划：</p><p><a href="https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gaia-14 AB b</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/bfb8865847bc13.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/bfb8865847bc13.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:31:19 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>地外生命</category>
-      <description><![CDATA[Gaia-14 AB b是一颗围绕A型恒星运行的气态巨行星。其质量为20. 3个木星质量，它绕恒星一周需要3.7年，距离恒星0. 距离其恒星0.0336天文单位。该行星于2026年被宣布发现。]]></description>
-      <content:encoded><![CDATA[<p>盖亚-14 AB b</p><p>系外行星的真相系外行星的类型恒星什么是宇宙</p><p>重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录</p><p>发现仪表板我们如何发现和描述任务系外行星目录</p><p>系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏</p><p>故事专题博客多媒体术语表关注系外行星参与其中系外行星观测</p><p>系外行星探索计划NASA系外行星科学研究所</p><p>探索更多来自NASA的主题</p><p>寻找生命</p><p>恒星</p><p>宇宙</p><p>黑洞</p><p><a href="https://science.nasa.gov/exoplanet-catalog/gaia-14-ab-b/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>PDS 70 e</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/495ad096cefcc9.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/495ad096cefcc9.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:31:19 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>地外生命</category>
-      <description><![CDATA[PDS 70 e是一颗围绕K型恒星运行的气态巨行星。它的质量是木星的9. 2个木星质量，它绕恒星一周需要2.4年，距离恒星1. 距离其恒星 1.761 个天文单位。该行星的发现于2026年宣布。]]></description>
-      <content:encoded><![CDATA[<p>PDS 70…</p><p>系外行星小知识系外行星的类型恒星什么是宇宙</p><p>重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录</p><p>发现仪表板我们如何发现和描述任务系外行星目录</p><p>系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏</p><p>故事专题博客多媒体术语表关注系外行星参与其中系外行星观测</p><p>系外行星探索计划NASA系外行星科学研究所</p><p>探索更多来自NASA的主题</p><p>寻找生命</p><p>恒星</p><p>宇宙</p><p>黑洞</p><p><a href="https://science.nasa.gov/exoplanet-catalog/pds-70-e/">核对官方原文</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
