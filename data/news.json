@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-23T21:17:41.925Z",
+  "updatedAt": "2026-12-24T00:17:24.877Z",
   "items": [
+    {
+      "id": "904a9c6ad9d27c",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "publishedAt": "2026-12-23T22:42:08.000Z",
+      "title": "“好奇”号博客，第5111-5124个火星日：火星上的这个节日季，漫游车欢乐多",
+      "titleOriginal": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "作者：露西·汤普森，加拿大新不伦瑞克大学高级研究科学家地球规划日期：2026年12月21日星期一我很荣幸能在我们规划14个火星日的假日活动之际撰写今年的最后一篇博客。对于“好奇号”以及科学和工程团队来说，这一年真是意义非凡。",
+      "summaryOriginal": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams.",
+      "contentOriginal": "Mission OverviewWhere is Curiosity?Mission Updates\n\nOverviewInstrumentsHighlightsExploration Goals\n\nCuriosity Raw ImagesImagesVideosAudioMosaicsMore Resources\n\nMars Perseverance RoverMars Curiosity RoverMars Reconnaissance OrbiterMars OdysseyMore Mars Missions\n\n3 min read\n\nWritten by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada\n\nEarth planning date: Monday, Dec. 21, 2026\n\nI have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars. During this holiday plan, we should achieve another major milestone. On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world. That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111. This milestone marks a moment to reflect on the amazing engineering and science that has enabled rover exploration of Mars and the accomplishments of these two rovers in particular. I have been lucky enough to be a member of the Curiosity science and APXS teams since launch, and I continue to be excited by every new workspace and drive direction image and the prospect of what we still have to discover.\n\nAfter all these achievements, Curiosity will get to take a bit of a hard-earned rest over the 14 sols, with 10 sols of REMS only activities. However, we are also planning a number of science observations and a drive to set us up for the New Year. Fittingly, we are currently at a very interesting exposure of darker toned, more resistant bedrock which forms a layer that can be traced over hundreds of meters from orbit, and in Mastcam and Navcam images. We are investigating the texture, sedimentary structures, context and chemistry to determine its relationship to the bedrock we have been driving over. Are we looking at a change in depositional environment and/or alteration? We will get ChemCam LIBS and APXS chemistry on examples of the bedrock and apparent nodules, and MAHLI close up imaging and Mastcam imaging to examine the textures in more detail.\n\nAs well as looking in the nearfield, there are several large Mastcam mosaics planned to capture the spectacular scenery around us. This helps us to place our current location in the larger scale context, as well as plan for future observations and drives.\n\nNavcam and Mastcam imaging is planned to allow continued monitoring of environmental and atmospheric conditions in Gale crater. We will also capture combined observations of the atmosphere with APXS and ChemCam passive mode.\n\nCuriosity will drive away on sol 5123, along the resistant ridge to another block of interest derived from this ridge. We will all be rover-joyed to return in the New Year to another record broken on Mars, and the prospect of another year ahead of amazing science, engineering achievements and milestones in Gale crater.\n\nWant to read more posts from the Curiosity team? Visit Mission Updates\n\nWant to read more posts from the Curiosity team?\n\nWant to learn more about Curiosity’s science instruments? Visit the Science Instruments page\n\nWant to learn more about Curiosity’s science instruments?\n\nShare\n\nDetails\n\nRelated Terms\n\nExplore More\n\nCuriosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’\n\nPerseverance Update: The Martian Graffiti Artist\n\nCuriosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles\n\nDiscover More Topics From NASA\n\nMars\n\nMars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…\n\nSkyFall\n\nNASA's SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…\n\nPerseverance Rover\n\nThis rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…\n\nMars Exploration Science",
+      "category": "行星科学",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+      "content": "",
+      "translationPending": false,
+      "contentTranslationPending": true,
+      "lastTranslationAttemptAt": "2026-12-24T00:17:24.877Z"
+    },
     {
       "id": "3697408abb7ce8",
       "source": "NASA",
@@ -803,27 +820,10 @@
       "contentFetchAttemptAt": "2026-12-14T14:18:01.308Z",
       "translationPending": false,
       "lastTranslationAttemptAt": "2026-12-14T21:17:21.236Z"
-    },
-    {
-      "id": "6556a43b183220",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/habitable-worlds-observatory-sig-seminar-16-dec-2026/",
-      "publishedAt": "2026-12-14T11:01:38.000Z",
-      "title": "宜居世界观测站特别兴趣小组研讨会，2026年12月16日",
-      "titleOriginal": "Habitable Worlds Observatory SIG Seminar, 16 Dec 2026",
-      "summary": "本次研讨会将介绍项目办公室、CSIT的最新动态以及近期与HWO相关的工作。",
-      "summaryOriginal": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
-      "contentOriginal": "Habitable Worlds Observatory…\n\nProgram Analysis Group (PhysPAG)Science GroupsMeetingsCosmic PathfindersScience GapsEarly Career Workshops\n\nHabitable Worlds Observatory Science Interest Group\n\nLocation\n\nVirtual\n\nDates\n\n16 December 202610:00 am PT / 1:00 pm ET\n\nCommunity\n\nHWO SIG\n\nType\n\nSeminar\n\nThis seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.\n\nAgenda\n\nSeminar Connection\n\nNews Straight to Your Inbox\n\nSubscribe to your community email news list\n\nWe will never share your email address.",
-      "category": "地外生命",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/non-stellem-assets/banner_wt-home-adbox-eagle.jpg?w=1536&h=1200&fit=clip",
-      "content": "宜居世界观测台……\n\n项目分析小组（PhysPAG）科学小组会议宇宙探路者科学鸿沟早期职业研讨会\n\n宜居世界观测台科学兴趣小组\n\n地点\n\n线上\n\n日期\n\n2026年12月16日太平洋时间上午10:00 / 美国东部时间下午1:00\n\n社区\n\nHWO SIG\n\n类型\n\n研讨会\n\n本次研讨会将介绍项目办公室、CSIT 的最新动态以及近期与 HWO 相关的工作。\n\n议程\n\n研讨会链接新闻直接发送到您的收件箱\n\n订阅您的社区电子邮件新闻列表\n\n我们绝不会分享您的电子邮件地址。",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-14T18:17:20.874Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-24",
-    "characters": 48358
+    "characters": 49885
   }
 }
