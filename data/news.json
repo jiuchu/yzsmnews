@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-29T21:17:33.834Z",
+  "updatedAt": "2026-12-29T23:43:48.343Z",
   "items": [
+    {
+      "id": "2c1bac004893ea",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/roverscape/",
+      "publishedAt": "2026-12-29T22:35:31.000Z",
+      "title": "Roverscape",
+      "titleOriginal": "Roverscape",
+      "summary": "位于美国宇航局艾姆斯研究中心的Roverscape是一个100米 x 80米（足球场大小）的户外研发设施，为月球、火星和其他行星探索任务的机器人移动、自主导航、感知、挖掘、钻探和表面作业技术提供支持。",
+      "summaryOriginal": "Roverscape at NASA Ames Research Center is a 100m x 80m (football field-sized) outdoor research and development facility supporting robotic mobility, autonomous navigation, perception, excavation, drilling, and surface operations technologies for lunar, Martian, and other planetary exploration missions.",
+      "contentOriginal": "Roverscape at NASA Ames Research Center is a 100m x 80m (football field-sized) outdoor research and development facility supporting robotic mobility, autonomous navigation, perception, excavation, drilling, and surface operations technologies for lunar, Martian, and other planetary exploration missions. The facility provides realistic terrain, regolith simulants, boulder fields, craters, lighting extremes, and field operations support for rover testing, validation, and mission analog activities. The site also includes a specialized capacity to freeze soil for testing lunar rover drilling capabilities, using a subsurface liquid nitrogen freezer assembly. Networking andpower connections are available throughout the outdoor test area. The facility supports creation of complete darkness conditions for nighttime testing and simulation of permanently shadowed lunar environments. Theopen-air configuration is also necessary to support activities requiring direct visibility to the Moon, Sun, andother celestial targets for tracking, navigation, and sensor testing.\n\nLearn More About Roverscape\n\nTesting on the Roverscape – Atacama Rover Astrobiology Drilling Studies\n\nAtacama Rover Astrobiology Drilling Studies (ARADS)\n\nNASA Ames Astrogram – July/August 2024",
+      "category": "行星科学",
+      "image": "https://www.nasa.gov/wp-content/uploads/2021/05/acd20-0069-038.jpg?w=2048",
+      "content": "NASA艾姆斯研究中心的Roverscape是一个100米 x 80米（足球场大小）的户外研发设施，为月球、火星和其他行星探索任务的机器人移动、自主导航、感知、挖掘、钻探和表面作业技术提供支持。该设施提供逼真的地形、月壤模拟物、巨石区、陨石坑、极端光照条件和野外为月球车测试、验证和任务模拟活动提供运营支持。该场地还具备专门的土壤冷冻能力，可使用地下液氮冷冻装置来测试月球车的钻探能力。整个室外测试区域均配备了网络和电源连接。该设施支持营造完全黑暗的条件，用于夜间测试和模拟永久阴影的月球环境。露天配置对于支持需要直接观测月球、太阳和其他天体目标以进行跟踪、导航和传感器测试的活动也是必不可少的。\n\n进一步了解 Roverscape\n\n在Roverscape上进行测试 – 阿塔卡马漫游车天体生物学钻探研究\n\n阿塔卡马漫游车天体生物学钻探研究（ARADS）\n\nNASA艾姆斯研究中心天文学报– 2024年7月/8月",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-29T23:43:48.343Z"
+    },
     {
       "id": "8021f9b7264462",
       "source": "NASA",
@@ -802,27 +819,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-18T17:44:12.731Z"
-    },
-    {
-      "id": "a0926a337270f0",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "publishedAt": "2026-12-16T23:03:19.000Z",
-      "title": "“毅力”号最新消息：三十位科学家、两张地图、一个陨石坑边缘",
-      "titleOriginal": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "summary": "作者：Margaret Deahn，普渡大学博士候选人，2026年12月7日。2024年8月，美国宇航局的“火星2020”任务“毅力”号火星车开始穿越耶泽罗陨石坑的边缘。但在着陆器开始攀爬之前，团队需要一张背景地图，以帮助他们确定着陆器需要调查的感兴趣目标。",
-      "summaryOriginal": "Written by Margaret Deahn, Ph. D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover.",
-      "contentOriginal": "Mission OverviewRover ComponentsMars Rock SamplesWhere is Perseverance?Ingenuity Mars HelicopterMission Updates\n\nOverviewObjectivesInstruments Highlights Exploration Goals\n\nPerseverance Raw ImagesImagesVideosAudioMore Resources\n\nMars Perseverance RoverMars Curiosity RoverMars Reconnaissance OrbiterMars OdysseyMore Mars Missions\n\nWritten by Margaret Deahn, Ph.D. candidate at Purdue University\n\nDec. 7, 2026\n\nIn August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one year before the rover began its ascent, a group of Mars 2020 scientists worked together to map the rock units of the rim and place them in their regional context.\n\nHow do over 30 scientists make a map together? First, we divide Jezero crater’s rim into 36 quadrangles or “quads.” To help keep us organized, we informally name each quad after an Earth-based national park or preserve. We assemble a team of mappers to draw contacts (or boundaries between different rock types) in the individual quads, and a group of three Mapping Specialists to compile the individual quads into one big file. The Mapping Lead then carefully edits the contacts to be consistent across all 36 quads, writes descriptions for each rock type, and finalizes the geologic map.\n\nOur geologic map represents the materials we are observing from orbit (Figure a, in the accompanying graphic). However, the rim of Jezero crater is very eroded, and scientists are interested in how different rock outcrops investigated by the rover may be connected to one another. Therefore, we created a more simplified “interpreted bedrock map” (Figure b in the above graphic), including nine rock units that recorded the formation of both Jezero crater itself and the Isidis basin, the last giant impact on Mars. We also find evidence of rock units that may be even older than the Isidis basin, which would make them the oldest in-place bedrock ever explored on any planet. The rover’s science team is currently using these maps to locate regions of interest for in situ analysis and sampling for potential future return to Earth via Mars Sample Return.\n\nIf you’re interested in learning more about the crater rim mapping effort and those who helped make it possible, please check out the recently published research article, “Mapping the Western Jezero Crater Rim From Orbit: Connections to Regional Geologic Units and Context for Exploration by the Mars 2020 Perseverance Rover.”\n\nWant to read more posts from the Perseverance team? Visit Mission Updates\n\nWant to read more posts from the Perseverance team?\n\nWant to learn more about Perseverance’s science instruments? Visit the Science Instruments page\n\nWant to learn more about Perseverance’s science instruments?\n\nExplore More\n\nPerseverance Update: When Hearing Hoofbeats, Think… Zebras\n\nSols 5091-5096: The Little Camera That Could\n\nCuriosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science\n\nDiscover More Topics From NASA\n\nAll Mars Resources\n\nExplore this collection of Mars images, videos, resources, PDFs, and toolkits. Discover valuable content designed to inform, educate, and inspire,…\n\nRover Basics\n\nEach robotic explorer sent to the Red Planet has its own unique capabilities driven by science. Many attributes of a…\n\nMars Exploration Science\n\nMars Perseverance Rover\n\nThe Mars Perseverance rover is the first leg the Mars Sample Return Campaign’s interplanetary relay team. Its job is to…",
-      "category": "行星科学",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
-      "content": "任务概览\n\n漫游车组件\n\n火星岩石样本\n\n“毅力”号在哪里？“机智”号火星直升机任务最新动态\n\n概览目标仪器亮点探索目标\n\n“毅力”号原始图像图像视频音频更多资源\n\n“毅力”号火星车“好奇”号火星车火星勘测轨道器“奥德赛”号火星探测器更多火星任务\n\n作者：玛格丽特·迪恩，普渡大学博士候选人\n\n2026年12月7日\n\n8月2024年，美国宇航局的“2020火星任务”毅力号火星车开始穿越杰泽罗陨石坑的边缘。但在着陆车开始攀爬之前，团队需要一张背景地图，以帮助他们确定着陆车需要调查的重点目标。在漫游车开始攀爬约一年之前，一群“2020火星”任务的科学家共同绘制了环形山边缘的岩石单元图，并将它们置于其所在区域的背景中。\n\n如何30多名科学家如何共同绘制一张地图？首先，我们将耶泽罗陨石坑的边缘划分为36个四边形，或称“四边形区”。为了便于管理，我们非正式地以地球上的国家公园或保护区的名字来命名每个象限。我们组建了一支制图员团队，负责在各个象限中绘制接触带（或不同岩性之间的边界），并组建了一支由三名制图专家组成的团队，负责将各个象限汇编成一张大文件。然后，制图负责人仔细编辑接触关系，确保所有36个象限的接触关系一致，为每种岩石类型撰写描述，并完成地质图。\n\n我们的地质图代表了我们从轨道上观察到的物质（随附图中的图a）。然而，耶泽罗陨石坑的边缘受到严重侵蚀，科学家们对火星车所调查的不同岩石露头可能相互关联。因此，我们绘制了一张更加简化的“解释性基岩图”（上图中的图 b），其中包含九个岩石单元，它们记录了耶泽罗陨石坑本身和伊西迪斯盆地（火星上最后一次巨型撞击）的形成过程。我们还发现了可能比伊斯基德盆地还要古老的岩石单元的证据，这将使它们成为迄今为止所探索的最古老的原位基岩。火星车的科学团队目前正在使用这些地图来定位感兴趣的区域，以便进行原位分析和采样，未来有望通过“火星样品返回”计划将样品带回地球。\n\n如果您有兴趣进一步了解陨石坑边缘测绘工作以及为这项工作做出贡献的人员，请参阅最近发表的研究文章《从轨道：与区域地质单元的联系以及“火星2020”毅力号火星车探索的背景。”\n\n想阅读更多来自“毅力”号团队的文章吗？请访问任务最新动态\n\n想阅读更多来自“毅力”号团队的文章吗？\n\n想了解更多关于“毅力”号科学仪器的信息吗？访问“科学仪器”页面\n\n想进一步了解“毅力”号的科学仪器吗？\n\n探索更多“毅力”号最新消息：听到蹄声时，要想到……斑马\n\n第5091-5096个火星日：有能力的小相机\n\n“好奇”号博客，第5084至5090个火星日：一个充满精彩科学内容的感恩节计划\n\n探索更多来自NASA的主题\n\n所有火星资源\n\n探索这个火星图像、视频、资源、PDF和工具包的合集。探索旨在提供信息、教育和启发……的宝贵内容。\n\n漫游车基础知识\n\n每个被送往红色星球的机器人探测器具备由科学驱动的独特能力。……的许多属性\n\n火星探索科学\n\n“毅力”号火星车\n\n“毅力号”火星车是火星样品返回计划星际接力团队的第一棒。它的任务是……",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-17T18:17:19.450Z"
     }
   ],
   "translationUsage": {
     "date": "2026-12-30",
-    "characters": 45346
+    "characters": 48404
   }
 }
