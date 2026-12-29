@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-29T15:17:21.495Z",
+  "updatedAt": "2026-12-29T17:19:46.188Z",
   "items": [
+    {
+      "id": "7f944f5ff2eb0f",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "publishedAt": "2026-12-29T15:23:02.000Z",
+      "title": "猎户座A中壮观多彩的景象",
+      "titleOriginal": "Dramatic, Colorful Scene in Orion A",
+      "summary": "这张于2026年12月16日发布的照片展示了猎户座A，这是一团巨大的星际气体和尘埃云。像这样的云是恒星形成的理想场所。来自钱德拉X射线天文台和欧空局（欧洲航天局）XMM-牛顿望远镜的X射线（粉色和紫色）揭示了正在喷射X射线爆发和强风的年轻恒星。",
+      "summaryOriginal": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out",
+      "contentOriginal": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material for future generations of stars.\n\nImage credit: X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "category": "深空探测",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+      "content": "这张于2026年12月16日发布的图像展示了猎户座A，这是一团巨大的星际气体和尘埃云。像这样的云是恒星形成的理想场所。来自钱德拉X射线天文台和欧空局（欧洲航天局）XMM-牛顿望远镜的X射线（粉色和紫色）揭示了年轻恒星向星云复合体喷射X射线爆发和强风。美国宇航局的詹姆斯·韦伯太空望远镜（红色、绿色、青色和蓝色）显示了气体的壮观结构，这种气体是未来几代恒星的原材料。\n\n图像来源：X射线：（钱德拉）NASA/CXC/SAO，（XMM）ESA/XMM-牛顿；红外：ESA/韦伯/NASA/CSA/T. Megeath、M. Zamani；图像处理：NASA/CXC/SAO/L. Frattare",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-29T17:19:46.188Z"
+    },
     {
       "id": "3035d8a7440540",
       "source": "NASA",
@@ -802,27 +819,10 @@
       "translationPending": false,
       "contentTranslationPending": false,
       "lastTranslationAttemptAt": "2026-12-16T21:17:17.082Z"
-    },
-    {
-      "id": "1d892bd33be8bc",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "publishedAt": "2026-12-16T16:45:01.000Z",
-      "title": "OSIRIS-APEX从远处观察地球",
-      "titleOriginal": "OSIRIS-APEX Sees Earth from a Distance",
-      "summary": "2025年9月23日，美国宇航局的OSIRIS-APEX在距离地球表面约2100英里（约3379公里）的高空飞过时拍摄了地球的图像。相比之下，低地轨道卫星通常位于最高约1,200英里（2,000公里）的高度。",
-      "summaryOriginal": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers).",
-      "contentOriginal": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view of Earth as the spacecraft flew over the Atlantic Ocean.\n\nLeading up to the flyby, the spacecraft collected data used to simulate a view of Earth as though it were distant exoplanets, evaluating for potential signs of habitability.\n\nImage credit: NASA/University of Arizona/Lockheed Martin",
-      "category": "行星科学",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
-      "content": "2025年9月23日，NASA的OSIRIS-APEX在飞越地球表面约2100英里（约3379公里）的高空时拍摄了地球的图像。相比之下，低地轨道卫星的高度通常可达约1200英里（2000公里）。这张由航天器的StowCam成像仪拍摄的图像显示了前景中的OSIRIS-APEX仪器甲板，同时展示了航天器飞越大西洋时看到的地球景象。海洋。\n\n在飞越之前，该航天器收集了用于模拟地球视图的数据，仿佛地球是遥远的系外行星，以评估潜在的宜居迹象。\n\n图片来源：NASA/亚利桑那大学/洛克希德·马丁公司",
-      "translationPending": false,
-      "contentTranslationPending": false,
-      "lastTranslationAttemptAt": "2026-12-17T00:11:44.498Z"
     }
   ],
   "translationUsage": {
-    "date": "2026-12-29",
-    "characters": 49960
+    "date": "2026-12-30",
+    "characters": 33688
   }
 }
