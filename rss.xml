@@ -5,9 +5,42 @@
     <link>https://jiuchu.github.io/yzsmnews/</link>
     <description>汇集 NASA、ESA 与中国国家航天局公开发布的宇宙生命、系外行星、行星科学、生命支持和深空探测动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:40:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:17:23 GMT</lastBuildDate>
     <atom:link href="https://jiuchu.github.io/yzsmnews/rss.xml" rel="self" type="application/rss+xml" />
     <managingEditor>noreply@jiuchu.top (宇宙生命)</managingEditor>
+    <item>
+      <title>Announcement of Collaborative Opportunity project with Lunar Outpost (ACO-LO)</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/68d7b52e0eb6dd.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/68d7b52e0eb6dd.html</guid>
+      <pubDate>Wed, 30 Dec 2026 23:54:09 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[Find out more about the Announcement of Collaborative Opportunity award funded between Lunar Outpost LLC and NASA Ames Research Center’s Distributed Spacecraft Autonomy (DSA) group, known as ACO-LO. This effort primarily consists of porting DSA software for Lunar Outpost space systems.]]></description>
+      <content:encoded><![CDATA[<p>Announcement of Collaborative Opportunity project with Lunar Outpost (ACO-LO)</p><p>Find out more about the Announcement of Collaborative Opportunity award funded between Lunar Outpost LLC and NASA Ames Research Center’s Distributed Spacecraft Autonomy (DSA) group, known as ACO-LO. This effort primarily consists of porting DSA software for Lunar Outpost space systems.</p><p>Leadership</p><p>Jeremy Frank</p><p>Project Manager</p><p>NASA selected 41 proposals from 37 companies to advance technologies in support of the agency’s goals to establish a long-term…</p><p><a href="https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/aco-lo/">核对官方原文</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DISSTRack</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/5495e9c0e06672.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/5495e9c0e06672.html</guid>
+      <pubDate>Wed, 30 Dec 2026 23:50:19 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[Simulating lunar position, navigation, and timing strategies, the Distributed Intelligent Space Systems Test Rack (DISSTRack) team within NASA Ames Intelligent Systems Division serves as a testbed for hardware, software, and simulation capabilities.]]></description>
+      <content:encoded><![CDATA[<p>Distributed Intelligent Space Systems Test Rack (DISSTRack)</p><p>Simulating lunar position, navigation, and timing strategies, the Distributed Intelligent Space Systems Test Rack (DISSTRack) team within NASA Ames Intelligent Systems Division serves as a testbed for hardware, software, and simulation capabilities.</p><p>Hardware</p><p>A multi-processor-in-the-loop testbed, applying state-of-the-art scalable test coordination, enables building, testing, and validating hundreds of spacecraft ‘flat-sats,’ which are taken directly from the testbed, integrated into a satellite bus, and launched</p><p>Software</p><p>The state of the art for multi-spacecraft testing first performs distributed simulation in software containers, then deploys flight software to scalable flat sat computers, and injects data to simulate realistic complex scenarios on flight hardware.</p><p>Simulation</p><p>The testbed runs complex, realistic scenarios against the actual flight software, running on the real flight hardware, ensuring the correct behavior of the whole multi-spacecraft system before rapid deployment.</p><p>leadership</p><p>Aaron Woodard</p><p>Project Manager</p><p>Discover More Topics From NASA</p><p>Starling</p><p>Moon Base</p><p>Growing the Lunar Economy</p><p>Missions</p><p><a href="https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/disstrack/">核对官方原文</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lunar Swarm</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/0c5562f5cfc925.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/0c5562f5cfc925.html</guid>
+      <pubDate>Wed, 30 Dec 2026 23:42:37 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>行星科学</category>
+      <description><![CDATA[A swarm is a multi-agent, coordinated, autonomous system distributed across multiple spacecraft. Our team works to identify existing swarm capabilities and asses their potential for persistent lunar space situational awareness, surface monitoring, and distributed autonomy demonstrations.]]></description>
+      <content:encoded><![CDATA[<p>Maturing technologies that enable multi-agent swarms to autonomously operate and perform missions across the lunar domain.</p><p>A swarm is a multi-agent, coordinated, autonomous system distributed across multiple spacecraft. Our team works to identify existing swarm capabilities and asses their potential for persistent lunar space situational awareness, surface monitoring, and distributed autonomy demonstrations. A key objective is to inform the design of a next-generation multi-agent swarm that can perform autonomous distributed remote sensing, position, navigation, and timing (PNT) services, automated deployment that leverages autonomy, edge computing, and interoperable networking to enable cooperative operations without the need for immediate human operation.</p><p>Downloads</p><p>Multi-Agent Swarm State of the Art Report</p><p>Dec 23, 2026</p><p>PDF (1.91 MB)</p><p>Leadership</p><p>Caleb Adams</p><p>Project Manager &amp; Principal Investigator</p><p>Rachel Ticknor</p><p>Lead Systems Engineer</p><p>Trey Smith</p><p>Crosscutting Autonomy Lead</p><p>The Lunar Swarm Team</p><p>Systems Engineering Formulation Team</p><p>Communications Formulation Team</p><p>Orbital Computer Vision Formulation Team</p><p>Surface Computer Vision Formulation Team</p><p>Fault Detection Isolation and Recovery Formulation Team</p><p>Navigation Formulation Team</p><p>Discover More Topics From NASA</p><p>Starling</p><p>Moon Base</p><p>Growing the Lunar Economy</p><p>Missions</p><p><a href="https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/lunar-swarm/">核对官方原文</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>TB 26-11：用于高氧环境的机织面料</title>
       <link>https://jiuchu.github.io/yzsmnews/news/8b187759e9aa65.html</link>
@@ -502,39 +535,6 @@
       <category>地外生命</category>
       <description><![CDATA[HD 200297 b是一颗气态巨行星，围绕一颗A型恒星运行。其质量为木星的1. 4个木星质量，它绕恒星一周需要4.5年，距离恒星2. 距离其恒星 2.7608656022247 个天文单位。该行星的发现于2026年宣布。]]></description>
       <content:encoded><![CDATA[<p>HD 200297…</p><p>系外行星的真相系外行星的类型恒星什么是宇宙</p><p>重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录</p><p>发现仪表板我们如何发现和表征任务系外行星目录</p><p>系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系《失落的宇宙》游戏</p><p>故事专题博客多媒体术语表关注系外行星参与其中系外行星观测</p><p>系外行星探索计划NASA系外行星科学研究所</p><p>探索更多来自NASA的主题</p><p>寻找生命</p><p>恒星</p><p>宇宙</p><p>黑洞</p><p><a href="https://science.nasa.gov/exoplanet-catalog/hd-200297-b/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>HD 120056 b</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/2de666f0bf9e2c.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/2de666f0bf9e2c.html</guid>
-      <pubDate>Thu, 17 Dec 2026 23:47:11 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>地外生命</category>
-      <description><![CDATA[HD 120056 b是一颗围绕A型恒星运行的气态巨行星。其质量为 10 个木星质量，绕恒星运行一周需要 324.5 天，距离恒星 0. 距离其恒星 0.93330519766817 个天文单位。该行星于2026年被宣布发现。]]></description>
-      <content:encoded><![CDATA[<p>HD 120056…</p><p>系外行星的真相系外行星的类型恒星什么是宇宙</p><p>重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录</p><p>发现仪表板我们如何发现和描述任务系外行星目录</p><p>系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏</p><p>故事专题博客多媒体术语表关注系外行星参与其中系外行星观测</p><p>系外行星探索计划NASA系外行星科学研究所</p><p>探索更多来自NASA的主题</p><p>寻找生命</p><p>恒星</p><p>宇宙</p><p>黑洞</p><p><a href="https://science.nasa.gov/exoplanet-catalog/hd-120056-b/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>阿波罗 17 号月球地质工具</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/8ebd8785719e80.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/8ebd8785719e80.html</guid>
-      <pubDate>Thu, 17 Dec 2026 20:15:24 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>行星科学</category>
-      <description><![CDATA[现在，您可以3D打印出宇航员兼地质学家哈里森·施密特（Harrison Schmitt）所使用的阿波罗17号月球地质工具的专属高品质展示级复制品！NASA专门为阿波罗17号任务设计了工具，用于从月球采集岩石和土壤样本。]]></description>
-      <content:encoded><![CDATA[<p>现在，您可以3D打印出宇航员兼地质学家哈里森·施密特（Harrison Schmitt）所使用的阿波罗17号月球地质工具的专属展示级复制品！NASA专门为阿波罗17号任务设计了工具，用于采集月球岩石和土壤样本。以下是六种工具，它们对于实现任务的地质学目标以及在月球上取得突破性发现至关重要。</p><p>取样管</p><p>12月17日，2026</p><p>(2.22 MB)</p><p>加长手柄</p><p>(5.85 MB)</p><p>锤子</p><p>(5.52 MB)</p><p>耙子</p><p>(25.76 MB)</p><p>铲子</p><p>(20.82 MB)</p><p>钳子</p><p>(22.90 MB)</p><p><a href="https://science.nasa.gov/3d-resources/apollo-17-lunar-geology-tools/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>常见问题FAQ</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/f2ab13646aafce.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/f2ab13646aafce.html</guid>
-      <pubDate>Thu, 17 Dec 2026 19:17:38 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>行星科学</category>
-      <description><![CDATA[关于美国宇航局（NASA）《每日月球指南》的疑问，在此为您解答。]]></description>
-      <content:encoded><![CDATA[<p>为什么月球地图上没有突出显示任何地点？</p><p>在新月和最细的月牙阶段，您不会看到任何高亮显示的地点，因为月球朝向地球的一面全部（或几乎全部）都处于阴影中。</p><p>为什么你们要询问我所在的半球？</p><p>根据您在全球上的位置，月亮看起来会有所不同。在北半球和南半球之间，观测点看起来是“颠倒”的。</p><p>哪种类型的我应该使用望远镜还是双筒望远镜？我需要使用观测设备吗？</p><p>好消息：月球离我们很近，亮度很高，因此即使不用任何辅助工具，也能用肉眼很好地观赏它！如果您选择使用观测设备，那么您的决定可能受到诸多因素的影响，包括您将如何使用该设备、您将观测什么，以及如果您要购买新设备，您的预算是多少。我们建议您咨询众多天文网站上有关使用双筒望远镜或天文望远镜时应注意什么的优秀指南。</p><p>为什么我不能让月球旋转？</p><p>由于潮汐锁定，从地球上只能看到月球的近侧。本观测指南展示了在特定日期从地球上看到的月球景象。</p><p>如何查找特定日期？</p><p>点击今日日期左侧的日历按钮，选择该月的另一天。本年度。</p><p>你们如何确定哪些景点最适合特定观赏模式？</p><p>我们的“推荐”地点是根据可见性、易于找到的程度以及对观赏者来说可能有多有趣来确定的。您还可以点击“全部”，查看在您所选日期应该可见的许多其他景点。</p><p><a href="https://science.nasa.gov/moon/daily-moon-guide/faq-2/">核对官方原文</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
