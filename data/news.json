@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:17:22.449Z",
+  "updatedAt": "2026-12-31T21:17:26.238Z",
   "items": [
     {
       "id": "4811db8ae0177f",
@@ -57,17 +57,17 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/aco-lo/",
       "publishedAt": "2026-12-30T23:54:09.000Z",
-      "title": "Announcement of Collaborative Opportunity project with Lunar Outpost (ACO-LO)",
+      "title": "与Lunar Outpost合作机会项目（ACO-LO）的公告",
       "titleOriginal": "Announcement of Collaborative Opportunity project with Lunar Outpost (ACO-LO)",
-      "summary": "Find out more about the Announcement of Collaborative Opportunity award funded between Lunar Outpost LLC and NASA Ames Research Center’s Distributed Spacecraft Autonomy (DSA) group, known as ACO-LO. This effort primarily consists of porting DSA software for Lunar Outpost space systems.",
+      "summary": "了解有关Lunar Outpost LLC与美国宇航局艾姆斯研究中心分布式航天器自主性（DSA）小组之间资助的合作机会奖（称为ACO-LO）的公告的更多信息。这项工作主要包括将 DSA 软件移植到 Lunar Outpost 航天系统。",
       "summaryOriginal": "Find out more about the Announcement of Collaborative Opportunity award funded between Lunar Outpost LLC and NASA Ames Research Center’s Distributed Spacecraft Autonomy (DSA) group, known as ACO-LO. This effort primarily consists of porting DSA software for Lunar Outpost space systems.",
       "contentOriginal": "Announcement of Collaborative Opportunity project with Lunar Outpost (ACO-LO)\n\nFind out more about the Announcement of Collaborative Opportunity award funded between Lunar Outpost LLC and NASA Ames Research Center’s Distributed Spacecraft Autonomy (DSA) group, known as ACO-LO. This effort primarily consists of porting DSA software for Lunar Outpost space systems.\n\nLeadership\n\nJeremy Frank\n\nProject Manager\n\nNASA selected 41 proposals from 37 companies to advance technologies in support of the agency’s goals to establish a long-term…",
       "category": "行星科学",
       "image": "https://www.nasa.gov/wp-content/uploads/2023/03/main-lunar-outpost.jpeg?w=1041",
-      "content": "",
-      "translationPending": true,
-      "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-31T12:17:47.671Z"
+      "content": "与Lunar Outpost的合作机会项目公告（ACO-LO）\n\n进一步了解由Lunar Outpost LLC与美国宇航局艾姆斯研究中心分布式航天器自主性（DSA）小组共同资助的合作机会公告奖项，该奖项被称为ACO-LO。这项工作主要包括将 DSA 软件移植到 Lunar Outpost 航天系统。\n\n领导层\n\nJeremy Frank\n\n项目经理\n\n美国宇航局从37家公司中选出了41项提案，以推进技术发展，支持该机构实现建立长期……的目标。",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-31T21:17:26.238Z"
     },
     {
       "id": "5495e9c0e06672",
@@ -76,32 +76,32 @@
       "publishedAt": "2026-12-30T23:50:19.000Z",
       "title": "DISSTRack",
       "titleOriginal": "DISSTRack",
-      "summary": "Simulating lunar position, navigation, and timing strategies, the Distributed Intelligent Space Systems Test Rack (DISSTRack) team within NASA Ames Intelligent Systems Division serves as a testbed for hardware, software, and simulation capabilities.",
+      "summary": "美国宇航局艾姆斯研究中心智能系统部门的分布式智能空间系统测试架（DISSTRack）团队模拟月球位置、导航和定时策略，充当硬件、软件和模拟功能的测试平台。",
       "summaryOriginal": "Simulating lunar position, navigation, and timing strategies, the Distributed Intelligent Space Systems Test Rack (DISSTRack) team within NASA Ames Intelligent Systems Division serves as a testbed for hardware, software, and simulation capabilities.",
       "contentOriginal": "Distributed Intelligent Space Systems Test Rack (DISSTRack)\n\nSimulating lunar position, navigation, and timing strategies, the Distributed Intelligent Space Systems Test Rack (DISSTRack) team within NASA Ames Intelligent Systems Division serves as a testbed for hardware, software, and simulation capabilities.\n\nHardware\n\nA multi-processor-in-the-loop testbed, applying state-of-the-art scalable test coordination, enables building, testing, and validating hundreds of spacecraft ‘flat-sats,’ which are taken directly from the testbed, integrated into a satellite bus, and launched\n\nSoftware\n\nThe state of the art for multi-spacecraft testing first performs distributed simulation in software containers, then deploys flight software to scalable flat sat computers, and injects data to simulate realistic complex scenarios on flight hardware.\n\nSimulation\n\nThe testbed runs complex, realistic scenarios against the actual flight software, running on the real flight hardware, ensuring the correct behavior of the whole multi-spacecraft system before rapid deployment.\n\nleadership\n\nAaron Woodard\n\nProject Manager\n\nDiscover More Topics From NASA\n\nStarling\n\nMoon Base\n\nGrowing the Lunar Economy\n\nMissions",
       "category": "行星科学",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/disstrack-2.jpg?w=2048",
-      "content": "",
-      "translationPending": true,
-      "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-31T12:17:47.671Z"
+      "content": "分布式智能空间系统测试机架 (DISSTRack)\n\nNASA艾姆斯研究中心智能系统部下的分布式智能空间系统测试机架（DISSTRack）团队模拟月球定位、导航和授时策略，充当硬件、软件和模拟功能的测试平台。\n\n硬件\n\n一个多处理器在环测试平台，采用最先进的可扩展测试协调技术，能够建造、测试和验证数百个航天器“平板卫星”，这些平板卫星直接从试验台取出，集成到卫星总线上，然后发射\n\n软件\n\n多航天器测试的最新技术首先在软件容器中执行分布式模拟，然后将飞行软件部署到可扩展的平板卫星计算机上，并注入数据以模拟飞行硬件。\n\n模拟\n\n测试平台在实际飞行硬件上运行复杂的、逼真的场景，与实际飞行软件进行对比，确保整个多航天器系统在快速部署前能够正确运行。\n\n领导层\n\nAaron Woodard\n\n项目经理\n\n探索更多来自NASA的主题\n\nStarling\n\n月球基地\n\n发展月球经济\n\n任务",
+      "translationPending": false,
+      "contentTranslationPending": false,
+      "lastTranslationAttemptAt": "2026-12-31T21:17:26.238Z"
     },
     {
       "id": "0c5562f5cfc925",
       "source": "NASA",
       "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/lunar-swarm/",
       "publishedAt": "2026-12-30T23:42:37.000Z",
-      "title": "Lunar Swarm",
+      "title": "月亮群",
       "titleOriginal": "Lunar Swarm",
-      "summary": "A swarm is a multi-agent, coordinated, autonomous system distributed across multiple spacecraft. Our team works to identify existing swarm capabilities and asses their potential for persistent lunar space situational awareness, surface monitoring, and distributed autonomy demonstrations.",
+      "summary": "群集是一个多智能体、协调的自主系统，分布在多艘航天器上。我们的团队致力于识别现有的群集能力，并评估其在持续月球空间态势感知、表面监测和分布式自主性演示方面的潜力。",
       "summaryOriginal": "A swarm is a multi-agent, coordinated, autonomous system distributed across multiple spacecraft. Our team works to identify existing swarm capabilities and asses their potential for persistent lunar space situational awareness, surface monitoring, and distributed autonomy demonstrations.",
       "contentOriginal": "Maturing technologies that enable multi-agent swarms to autonomously operate and perform missions across the lunar domain.\n\nA swarm is a multi-agent, coordinated, autonomous system distributed across multiple spacecraft. Our team works to identify existing swarm capabilities and asses their potential for persistent lunar space situational awareness, surface monitoring, and distributed autonomy demonstrations. A key objective is to inform the design of a next-generation multi-agent swarm that can perform autonomous distributed remote sensing, position, navigation, and timing (PNT) services, automated deployment that leverages autonomy, edge computing, and interoperable networking to enable cooperative operations without the need for immediate human operation.\n\nDownloads\n\nMulti-Agent Swarm State of the Art Report\n\nDec 23, 2026\n\nPDF (1.91 MB)\n\nLeadership\n\nCaleb Adams\n\nProject Manager & Principal Investigator\n\nRachel Ticknor\n\nLead Systems Engineer\n\nTrey Smith\n\nCrosscutting Autonomy Lead\n\nThe Lunar Swarm Team\n\nSystems Engineering Formulation Team\n\nCommunications Formulation Team\n\nOrbital Computer Vision Formulation Team\n\nSurface Computer Vision Formulation Team\n\nFault Detection Isolation and Recovery Formulation Team\n\nNavigation Formulation Team\n\nDiscover More Topics From NASA\n\nStarling\n\nMoon Base\n\nGrowing the Lunar Economy\n\nMissions",
       "category": "行星科学",
       "image": "https://www.nasa.gov/wp-content/uploads/2023/02/acd23-0077-003orig.jpg?w=2048",
       "content": "",
-      "translationPending": true,
+      "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-31T12:17:47.671Z"
+      "lastTranslationAttemptAt": "2026-12-31T21:17:26.238Z"
     },
     {
       "id": "8b187759e9aa65",
@@ -118,7 +118,7 @@
       "content": "",
       "translationPending": true,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-31T12:17:47.671Z"
+      "lastTranslationAttemptAt": "2026-12-31T21:17:26.238Z"
     },
     {
       "id": "2c1bac004893ea",
@@ -203,7 +203,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-31T12:17:47.671Z"
+      "lastTranslationAttemptAt": "2026-12-31T21:17:26.238Z"
     },
     {
       "id": "7a31939b71a370",
@@ -393,7 +393,7 @@
       "content": "",
       "translationPending": false,
       "contentTranslationPending": true,
-      "lastTranslationAttemptAt": "2026-12-31T12:17:47.671Z"
+      "lastTranslationAttemptAt": "2026-12-31T21:17:26.238Z"
     },
     {
       "id": "075d2efeb637da",
@@ -823,6 +823,6 @@
   ],
   "translationUsage": {
     "date": "2027-01-01",
-    "characters": 47293
+    "characters": 49950
   }
 }
