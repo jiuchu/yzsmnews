@@ -5,9 +5,20 @@
     <link>https://jiuchu.github.io/yzsmnews/</link>
     <description>汇集 NASA、ESA 与中国国家航天局公开发布的宇宙生命、系外行星、行星科学、生命支持和深空探测动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 16:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:17:34 GMT</lastBuildDate>
     <atom:link href="https://jiuchu.github.io/yzsmnews/rss.xml" rel="self" type="application/rss+xml" />
     <managingEditor>noreply@jiuchu.top (宇宙生命)</managingEditor>
+    <item>
+      <title>NASA’s EXCITE Completes Antarctic Scientific Balloon Flight</title>
+      <link>https://jiuchu.github.io/yzsmnews/news/ff2b01b26b60b4.html</link>
+      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/ff2b01b26b60b4.html</guid>
+      <pubDate>Sat, 02 Jan 2027 17:09:24 GMT</pubDate>
+      <dc:creator>NASA</dc:creator>
+      <source url="https://science.nasa.gov/">NASA</source>
+      <category>地外生命</category>
+      <description><![CDATA[The flight of NASA’s EXCITE (EXoplanet Climate Infrared TElescope) was safely terminated at 2:07 a. m. EST over Antartica. The mission remained in flight for 14 days, 11 hours. Balloon operators from NASA’s Columbia Scientific Facility in Palestine, Texas, sent termination commands separating the football-stadium-sized balloon from the payload.]]></description>
+      <content:encoded><![CDATA[<p>The flight of NASA’s EXCITE (EXoplanet Climate Infrared TElescope) was safely terminated at 2:07 a.m. EST over Antartica. The mission remained in flight for 14 days, 11 hours.</p><p>Balloon operators from NASA’s Columbia Scientific Facility in Palestine, Texas, sent termination commands separating the football-stadium-sized balloon from the payload. The balloon rapidly deflated and floated back to Earth. The EXCITE payload descended via parachute. Both the balloon and payload all landed nominally and recovery efforts are underway.</p><p>Learn more about EXCITE and track our next mission, ADAPT, that continues to look for flight opportunities.</p><p><a href="https://www.nasa.gov/blogs/scientific-balloons/2027/01/02/nasas-excite-completes-antarctic-scientific-balloon-flight/">核对官方原文</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>最新动态：美国宇航局2027年1月观星指南</title>
       <link>https://jiuchu.github.io/yzsmnews/news/4811db8ae0177f.html</link>
@@ -524,17 +535,6 @@
       <category>地外生命</category>
       <description><![CDATA[TOI-1699 A b是一颗类海王星系外行星，围绕一颗A型恒星运行。其质量为 13 个 9 个地球质量，它绕恒星一周需要 4.5 天，距离恒星 0. 距离其恒星 0.0536 天文单位。其发现于2026年宣布。]]></description>
       <content:encoded><![CDATA[<p>TOI-1699 A b</p><p>系外行星的真相系外行星的类型恒星什么是宇宙</p><p>重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为何进行搜寻目标恒星目录</p><p>发现仪表板我们如何发现和表征任务系外行星目录</p><p>系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏</p><p>故事专题博客多媒体术语表关注系外行星参与其中系外行星观测</p><p>系外行星探索计划NASA系外行星科学研究所</p><p>探索更多来自NASA的主题</p><p>寻找生命</p><p>恒星</p><p>宇宙</p><p>黑洞</p><p><a href="https://science.nasa.gov/exoplanet-catalog/toi-1699-a-b/">核对官方原文</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>TOI-1699 A c</title>
-      <link>https://jiuchu.github.io/yzsmnews/news/0412fc0e3b1363.html</link>
-      <guid isPermaLink="true">https://jiuchu.github.io/yzsmnews/news/0412fc0e3b1363.html</guid>
-      <pubDate>Thu, 17 Dec 2026 23:48:55 GMT</pubDate>
-      <dc:creator>NASA</dc:creator>
-      <source url="https://science.nasa.gov/">NASA</source>
-      <category>地外生命</category>
-      <description><![CDATA[TOI-1699 A c是一颗绕A型恒星运行的气态巨行星。其质量为5. 54 个木星质量，它绕恒星一周需要 108.8 天，距离恒星 0. 距离其恒星 0.4445 天文单位。该行星的发现于2026年宣布。]]></description>
-      <content:encoded><![CDATA[<p>TOI-1699 A c</p><p>系外行星小知识系外行星的类型恒星什么是宇宙</p><p>重大问题我们是孤独的吗？我们能找到生命吗？宜居带我们为什么进行搜寻目标恒星目录</p><p>发现仪表板我们如何发现和描述任务系外行星目录</p><p>系外行星探索者系外行星旅行局寻找行星的5种方法奇异新世界怪物宇宙恐怖星系“失落的宇宙”游戏</p><p>故事专题博客多媒体术语表关注系外行星参与其中系外行星观测</p><p>系外行星探索计划NASA系外行星科学研究所</p><p>探索更多来自NASA的主题</p><p>寻找生命</p><p>恒星</p><p>宇宙</p><p>黑洞</p><p><a href="https://science.nasa.gov/exoplanet-catalog/toi-1699-a-c/">核对官方原文</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
